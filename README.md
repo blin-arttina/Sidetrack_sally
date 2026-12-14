@@ -1,6 +1,6 @@
 <!--
   Owner:   Blind Art
-  Updated: 2026-12-14 10:10:00 CST (America/Chicago)
+  Updated: 2026-12-14 14:10:00 CST (America/Chicago)
 -->
 
 # Sidetrack Sally
@@ -20,10 +20,12 @@ Sidetrack Sally stories, books, characters and story art.
 | `writing/Secrets_Beyond` | Secrets Beyond, Chapters 1-4 |
 | `writing/Other` | Recommended reading list |
 | `characters` | Character profiles list |
+| `images/characters` | Character pictures: Sally, Zen Zena, Skater Skip, Ambush Annie, Creative Callie, Dark Dan, Darling Danielle, Grumpy Gus |
+| `production` | Potion of Focus storyboards and script, character voices and looks, press kit, Skater Skip cue sheet and voice layout |
 | `images/story_art` | Story pictures of Sally, Zen Xena and friends |
 | `archives` | Sidetrack Sally Full Collection ZIP |
 
-The `writing`, `characters`, `images/story_art` and `archives` folders were moved here from the Projects repository on 2026-12-14.
+The `writing`, `characters`, `images/story_art` and `archives` folders were moved here from the Projects repository on 2026-12-14. The `images/characters` and `production` folders came from the My_apps repository the same day. (A stray word "Jason" was removed from Potion_of_Focus_Storyboard_v2.json so it opens correctly.)
 
 ---
 © Blind Art. All rights reserved.
