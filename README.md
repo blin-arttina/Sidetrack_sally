@@ -1,6 +1,6 @@
 <!--
   Owner:   Blind Art
-  Updated: 2026-12-17 03:08:00 CST (America/Chicago)
+  Updated: 2026-12-17 03:12:00 CST (America/Chicago)
 -->
 
 # Sidetrack Sally
@@ -30,6 +30,8 @@ The `writing`, `characters`, `images/story_art` and `archives` folders were move
 On 2026-12-17, "The Whispering Grove.txt" (the voice-script version of Zen Zena and the Whispering Grove) was renamed `Zen_Zena_Whispering_Grove_Voice_Script.txt` and moved to `production`. The book version stays in the top folder as `Zen_Zena_Whispering_Grove.txt`.
 
 On 2026-12-17, Skater Skip and the Race Through the Rift was made ready for Book Animator: `production/Skater_Skip_Race_Through_the_Rift_Book_Animator_Script.txt` (load in section 1) and `production/Skater_Skip_Race_Through_the_Rift_Design_List.txt` (load in section 2, with `images/characters/Skater_Skip.png` as the design picture).
+
+On 2026-12-17, Skater Skip was set to always ride a skateboard (never rollerblades or skates) in the original story, Character_voices_and_looks.json, the character sheet page and the Book Animator files.
 
 ---
 © Blind Art. All rights reserved.
