@@ -1,11 +1,12 @@
 Owner: Blind Art
 Created: 2026-12-17T02:45:00-06:00 (America/Chicago)
-Modified: 2026-12-17T03:08:00-06:00 (America/Chicago)
+Modified: 2026-12-17T07:20:00-06:00 (America/Chicago)
 Copyright: (c) 2026 Blind Art. All rights reserved.
 
 Scene 1: The Challenge Begins
 Room: Neon Spires Starting Platform
 Here: Skater Skip, Nova
+Ride: off
 SFX: soft wind and crowd murmur
 Skater Skip and the Race Through the Rift. A Sidetrack Sally and Friends adventure.
 Skater Skip adjusted the glowing runes on his enchanted skateboard, his signature grin never fading.
@@ -30,6 +31,7 @@ Announcer (booming): Racers, prepare to launch in 3... 2... 1...
 Scene 2: Through the First Rift
 Room: Lava Rift
 Here: Skater Skip, Jett
+Ride: on
 SFX: portal whoosh
 The air exploded with shimmering energy as the gates opened, and the racers launched forward.
 Skip bent low, his skateboard sparking against the glowing sky-road.
@@ -51,6 +53,7 @@ A fire serpent lunged, but Skip rode up its back and launched off its tail, hitt
 Scene 3: The Frozen Zone
 Room: Frozen Rift
 Here: Skater Skip, Jett
+Ride: on
 SFX: howling wind
 Skip landed in the next dimension, a realm of ice and storms.
 His breath turned to mist, his board slipping on the frozen ground.
@@ -69,12 +72,14 @@ Skip spun through the next portal with style.
 Scene 4: The Final Rift
 Room: Neon Sky City Finish Line
 Here: Skater Skip, Jett
+Ride: on
 SFX: neon hum
 The last stretch of the race took Skip to a city of floating roads, a neon-lit dreamscape of hovering rails, gravity-defying buildings, and loops of energy roads twisting through the air.
 The finish line was in sight. Jett, somehow back in the race, was catching up fast.
 Skip breathed out slowly. Speed isn't just about going fast. It's about control.
 Jett, impatient, boosted forward too early, losing stability.
 Skip timed it perfectly. He crouched, hit his final acceleration glyph, and soared through the last rift, landing across the finish line with a perfect spin.
+Ride: off
 SFX: crowd cheering
 The crowd erupted. Skater Skip had won the Skyway Rift Race!
 Action: Jett falls down
