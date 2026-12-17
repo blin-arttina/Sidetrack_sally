@@ -1,6 +1,6 @@
 <!--
   Owner:   Blind Art
-  Updated: 2026-12-17 02:50:00 CST (America/Chicago)
+  Updated: 2026-12-17 03:05:00 CST (America/Chicago)
 -->
 
 # Sidetrack Sally
@@ -19,7 +19,7 @@ Sidetrack Sally stories, books, characters and story art.
 | `writing/Origins_of_Belief` | Origins of Belief, Chapters 1-10 |
 | `writing/Secrets_Beyond` | Secrets Beyond, Chapters 1-4 |
 | `writing/Other` | Recommended reading list |
-| `characters` | Character profiles list |
+| `characters` | Character profiles list, and `Sidetrack_Sally_Character_Sheet.html`: a black-background character sheet with every character's picture and profile |
 | `images/characters` | Character pictures: Sally, Zen Zena, Skater Skip, Ambush Annie, Creative Callie, Dark Dan, Darling Danielle, Grumpy Gus |
 | `production` | Potion of Focus storyboards and script, Zen Zena Whispering Grove voice script, Skater Skip Book Animator script and design list, character voices and looks, press kit, Skater Skip cue sheet and voice layout |
 | `images/story_art` | Story pictures of Sally, Zen Xena and friends |
