@@ -1,12 +1,14 @@
 Owner: Blind Art
 Created: 2026-12-17T02:45:00-06:00 (America/Chicago)
-Modified: 2026-12-17T07:20:00-06:00 (America/Chicago)
+Modified: 2026-12-17T07:15:00-06:00 (America/Chicago)
 Copyright: (c) 2026 Blind Art. All rights reserved.
 
 Scene 1: The Challenge Begins
 Room: Neon Spires Starting Platform
 Here: Skater Skip, Nova
 Ride: off
+Music: epic adventure orchestral
+Background sound: crowd murmur
 SFX: soft wind and crowd murmur
 Skater Skip and the Race Through the Rift. A Sidetrack Sally and Friends adventure.
 Skater Skip adjusted the glowing runes on his enchanted skateboard, his signature grin never fading.
@@ -20,7 +22,7 @@ Action: Skater Skip cracks his knuckles
 He cracked his knuckles.
 Skater Skip (grinning): Today, I'm winning.
 Enter: Jett
-SFX: crowd cheering
+SFX: stadium crowd roar
 The crowd roared as the racers lined up at the starting platform.
 The Ethereal Gates shimmered ahead, massive rings of glowing energy that would open portals to unknown places.
 To win, Skip had to ride through all five rift gates and cross the finish line first.
@@ -32,13 +34,17 @@ Scene 2: Through the First Rift
 Room: Lava Rift
 Here: Skater Skip, Jett
 Ride: on
+Music: energetic action race electronic
+Background sound: lava bubbling
 SFX: portal whoosh
 The air exploded with shimmering energy as the gates opened, and the racers launched forward.
 Skip bent low, his skateboard sparking against the glowing sky-road.
 SFX: electric zap
 He dodged an incoming arc-light bolt from Jett, the reigning champion, who had a habit of playing dirty.
 Skater Skip (calling out): Easy, Jett! Some of us have manners.
+SFX: skateboard rolling
 Skip ducked under a floating bridge, riding his board up a spiraling ramp toward the first gate.
+SFX: whoosh
 With a smooth jump-spin, he flipped through the shimmering portal and landed onto a river of molten lava.
 SFX: lava bubbling
 Skater Skip (yelping): Whoooa! Hot, hot, hot!
@@ -54,6 +60,8 @@ Scene 3: The Frozen Zone
 Room: Frozen Rift
 Here: Skater Skip, Jett
 Ride: on
+Music: energetic action race electronic
+Background sound: blizzard wind
 SFX: howling wind
 Skip landed in the next dimension, a realm of ice and storms.
 His breath turned to mist, his board slipping on the frozen ground.
@@ -65,22 +73,26 @@ Skip skidded just as Jett tried to shove him off course.
 Skip narrowed his eyes. He was polite, sure, but he wasn't going to let a cheat win.
 He grinned and activated his reverse-thrust glyphs, causing his board to suddenly grip the ice.
 Jett, expecting Skip to slide, miscalculated, and went flying into a snowbank.
-SFX: snow crunch
+SFX: snow thud
 Action: Jett falls down
+SFX: whoosh
 Skip spun through the next portal with style.
 
 Scene 4: The Final Rift
 Room: Neon Sky City Finish Line
 Here: Skater Skip, Jett
 Ride: on
+Music: energetic action race electronic
+Background sound: city hum
 SFX: neon hum
 The last stretch of the race took Skip to a city of floating roads, a neon-lit dreamscape of hovering rails, gravity-defying buildings, and loops of energy roads twisting through the air.
 The finish line was in sight. Jett, somehow back in the race, was catching up fast.
 Skip breathed out slowly. Speed isn't just about going fast. It's about control.
 Jett, impatient, boosted forward too early, losing stability.
+SFX: whoosh
 Skip timed it perfectly. He crouched, hit his final acceleration glyph, and soared through the last rift, landing across the finish line with a perfect spin.
 Ride: off
-SFX: crowd cheering
+SFX: stadium crowd roar
 The crowd erupted. Skater Skip had won the Skyway Rift Race!
 Action: Jett falls down
 Jett groaned, still stuck upside down on a floating platform.
