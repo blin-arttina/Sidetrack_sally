@@ -1,5 +1,6 @@
 Owner: Blind Art
 Created: 2026-12-17T02:45:00-06:00 (America/Chicago)
+Modified: 2026-12-17T03:08:00-06:00 (America/Chicago)
 Copyright: (c) 2026 Blind Art. All rights reserved.
 
 SKATER SKIP AND THE RACE THROUGH THE RIFT - CHARACTERS AND BACKGROUNDS
@@ -8,7 +9,7 @@ Visual style: Glowing dark fantasy anime style with bright neon colors
 
 DESIGN RULES
 Keep every character looking the same in every scene.
-Skater Skip always wears his rune-powered rollerblades, never a skateboard.
+Skater Skip always rides his rune-powered skateboard, never rollerblades or skates.
 Pictures are for all ages. No blood or scary gore.
 
 ==========
@@ -18,9 +19,9 @@ CHARACTERS
 1. Skater Skip (Skip)
 File name: Skater_Skip.png
 Young man, about 22, tan and athletic, masculine build
-Long blonde hair tied up in a man bun, bright blue eyes, a big friendly grin
+Long blonde hair, worn loose or tied up in a man bun, bright blue eyes, a big friendly grin
 Sleek racing jacket with a hood over a racing vest, skater-style clothes with fantasy trim
-Rune-powered rollerblades with glowing blue runes on the wheels
+Rune-powered skateboard with glowing blue runes on the deck and wheels
 Fearless, funny and always polite
 
 2. Nova
@@ -34,7 +35,7 @@ Smart, caring and a little worried about Skip
 Young man, about 25, the reigning champion and Skip's rival
 Spiky jet-black hair with a red streak, sharp gray eyes, cocky smirk
 Black and red armored racing suit with lightning-bolt patterns
-Red glowing hover-skates
+Red glowing hoverboard
 Competitive and plays dirty, but not truly evil
 
 4. Announcer
