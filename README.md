@@ -1,6 +1,6 @@
 <!--
   Owner:   Blind Art
-  Updated: 2026-12-14 14:10:00 CST (America/Chicago)
+  Updated: 2026-12-17 02:40:00 CST (America/Chicago)
 -->
 
 # Sidetrack Sally
@@ -21,11 +21,13 @@ Sidetrack Sally stories, books, characters and story art.
 | `writing/Other` | Recommended reading list |
 | `characters` | Character profiles list |
 | `images/characters` | Character pictures: Sally, Zen Zena, Skater Skip, Ambush Annie, Creative Callie, Dark Dan, Darling Danielle, Grumpy Gus |
-| `production` | Potion of Focus storyboards and script, character voices and looks, press kit, Skater Skip cue sheet and voice layout |
+| `production` | Potion of Focus storyboards and script, Zen Zena Whispering Grove voice script, character voices and looks, press kit, Skater Skip cue sheet and voice layout |
 | `images/story_art` | Story pictures of Sally, Zen Xena and friends |
 | `archives` | Sidetrack Sally Full Collection ZIP |
 
 The `writing`, `characters`, `images/story_art` and `archives` folders were moved here from the Projects repository on 2026-12-14. The `images/characters` and `production` folders came from the My_apps repository the same day. (A stray word "Jason" was removed from Potion_of_Focus_Storyboard_v2.json so it opens correctly.)
+
+On 2026-12-17, "The Whispering Grove.txt" (the voice-script version of Zen Zena and the Whispering Grove) was renamed `Zen_Zena_Whispering_Grove_Voice_Script.txt` and moved to `production`. The book version stays in the top folder as `Zen_Zena_Whispering_Grove.txt`.
 
 ---
 © Blind Art. All rights reserved.
