@@ -1,0 +1,88 @@
+Owner: Blind Art
+Created: 2026-12-19T15:30:00-06:00 (America/Chicago)
+Copyright: (c) 2026 Blind Art. All rights reserved.
+
+Scene 1: The Mission (Or So It Seemed)
+Room: Everwhim Market Street
+Here: Sidetrack Sally
+Music: whimsical fantasy adventure
+Background sound: market crowd chatter
+Crowd: Townsfolk (shoppers and market sellers of a cozy fantasy town, in colorful old-fashioned clothes)
+Prop: Parchment (a small rolled-open parchment note with neat handwriting lines, no readable words)
+Prop: Candles (three floating magic candles of cream wax, each with a small bright flame)
+SFX: footsteps on cobblestones
+Sidetrack Sally and the Potion of Focus. A Sidetrack Sally and Friends adventure.
+Sidetrack Sally dashed down the cobblestone streets of Everwhim, her mismatched enchanted robes billowing behind her. Her ornate staff clinked against her belt as she muttered to herself.
+Sidetrack Sally (cheerful): Right! Task for today, pick up a vial of Moonblossom Nectar. Easy peasy!
+SFX: paper rustle
+She reached into her satchel and pulled out a small parchment. It was a neatly written note from her mentor, Master Orwyn, who had long given up trusting Sally to remember important tasks.
+In neat letters, the note told her to go to the potion shop, buy Moonblossom Nectar, and come straight back. No detours. No distractions. Seriously.
+Sidetrack Sally (snorting): Pfft. As if I'd get distracted. I'm a professional wizard!
+SFX: magic chime
+A glimmer of movement caught her eye.
+Sidetrack Sally (excited): Oooooh! Floating candles!
+SFX: soft whoosh
+Within seconds, she had veered off course, chasing a trio of enchanted candles bobbing through the air.
+Action: the candles float away toward the bakery window
+The candles danced toward an open bakery window, filling the air with the scent of cinnamon buns.
+SFX: sniff
+Sally inhaled deeply.
+Sidetrack Sally (dreamy): Wait, what was I doing again?
+
+Scene 2: A Slight Detour (Okay, Maybe a Huge One)
+Room: Everwhim Town Square
+Here: Street Magician
+Music: playful magic circus
+Background sound: crowd murmur outdoor
+Crowd: Townsfolk
+Prop: Bun (three warm cinnamon buns with sticky white icing, stacked together)
+Prop: Fire Sprite (a tiny cute floating fire sprite, a little round flame creature with big friendly eyes)
+Prop: Glowing Orbs (three glowing magic orbs, one blue, one pink and one gold)
+Prop: Hat (a magician's tall black top hat with a purple band)
+Prop: Pudding (a wobbly bowl of pink pudding with a cherry on top)
+Action: Street Magician holds his hat
+SFX: shop door bell
+Enter: Sidetrack Sally
+Action: Sidetrack Sally carries the buns
+Ten minutes later, Sally exited the bakery with three buns, a tiny floating fire sprite that had somehow hitched a ride in her pocket, and absolutely no Moonblossom Nectar.
+Sidetrack Sally (determined, then excited): Alright, no more distractions. Focus, Sally! Focus... ooooooh! A STREET MAGICIAN!
+SFX: crowd applause
+A magician was juggling glowing orbs while a crowd cheered. Sally elbowed her way to the front, eyes wide with excitement.
+Sidetrack Sally (excited): Wait, I can do that!
+SFX: magic sparkle
+She grabbed her staff and flicked it dramatically. A flurry of golden sparks burst into the air.
+Sidetrack Sally (proud): Ta-da!
+SFX: crowd gasp
+The magician gasped. The crowd gasped. Sally gasped.
+SFX: cartoon pop
+Mostly because she had accidentally turned the magician's hat into a bowl of pudding.
+Sidetrack Sally (sheepish): Oops.
+
+Scene 3: The Consequences (And Also, More Distractions)
+Room: Magda's Potion Shop
+Here: Magda
+Music: cozy magical shop
+Background sound: bubbling potion
+Prop: Vial (a small glass vial of glowing silver-blue Moonblossom Nectar with a cork stopper)
+Prop: Frog (a tiny cute enchanted green frog, glowing faintly)
+SFX: shop door bell
+Enter: Sidetrack Sally
+By the time Sally actually made it to Magda's Potion Shop, the sun was already setting. The old potion maker squinted at her over tiny spectacles.
+Magda (dry): Let me guess. You got distracted.
+Sidetrack Sally (scoffing): What? Me? Pfft. No way. I just... took the scenic route?
+SFX: glass clink
+Action: Magda gives the vial to Sidetrack Sally
+Magda sighed and handed over the vial of Moonblossom Nectar.
+Sidetrack Sally (grinning): Thank you! Master Orwyn will be so happy I...
+She paused.
+Sidetrack Sally (confused): ...Wait, why did I need this again?
+Magda groaned.
+Sally clutched the vial.
+Sidetrack Sally (excited): Oh! Right! Focus potion! No time to waste! Must hurry home!
+She turned on her heel, then stopped.
+SFX: frog croak
+A tiny enchanted frog was croaking in the corner of the shop, glowing faintly.
+Sidetrack Sally (whispering): Ooooh. Shiny.
+Exit: Sidetrack Sally (right)
+And just like that, she was off again.
+The End. For now.
