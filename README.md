@@ -37,3 +37,5 @@ On 2026-12-17, Skater Skip was set to always ride a skateboard (never rollerblad
 
 ---
 © Blind Art. All rights reserved.
+
+On 2026-12-24, Grumpy Gus and the Siege of Ironhold was made ready for Book Animator 2.8: `production/Grumpy_Gus_Siege_of_Ironhold_Book_Animator_Script.txt` (section 1) and `production/Grumpy_Gus_Siege_of_Ironhold_Design_List.txt` (section 2, with `images/characters/Grumpy_Gus.png` as Gus's design picture). It has rain and a thunderstorm, raiders and castle soldiers in the background, Gus's greatsword and the young raider's wooden sword as props, music, background sounds and sound effects for each scene.
