@@ -1,0 +1,106 @@
+Owner: Blind Art
+Created: 2026-12-24T16:50:00-06:00 (America/Chicago)
+Copyright: (c) 2026 Blind Art. All rights reserved.
+
+Scene 1: A Royal Invitation
+Room: Velmoria Castle Hall
+Here: Darling Danielle
+Music: elegant medieval court
+Background sound: castle hall ambience
+Prop: Royal Letter (a rolled-open parchment letter with a red royal wax seal, no readable words)
+Prop: Rapier (an elegant thin silver rapier sword with a swept golden hilt)
+SFX: trumpet fanfare
+Darling Danielle and the Duel of Honor. A tale of chivalry, courage, and charm. A Sidetrack Sally and Friends adventure.
+The sun cast golden light over the Kingdom of Velmoria, where banners of silver and gold fluttered in the breeze.
+Action: Darling Danielle reads the royal letter
+SFX: paper unroll
+Lady Darling Danielle, the kingdom's most graceful, charismatic, and fiercely protective knight, adjusted the engravings on her polished armor as she read the message in her hand.
+A royal seal. An urgent request. A duel of honor.
+The message said that Sir Garrick, the Unyielding, had challenged Prince Eldric to a duel for the throne. But the prince was untrained in combat. The honor of the kingdom rested upon her blade. Would she fight in his stead?
+Darling Danielle (smirking): A battle for honor? Oh, how lovely.
+SFX: sword unsheath
+Action: Darling Danielle holds her rapier
+She secured her gleaming rapier at her side, the elegant weapon as swift and sharp as her wit. Her long, curly light brown hair cascaded down her back as she strode toward the castle courtyard.
+This would be no ordinary duel. This was a test of Velmoria's honor, and her own.
+Exit: Darling Danielle (right)
+
+Scene 2: The Duel Begins
+Room: Velmoria Castle Courtyard
+Here: Sir Garrick, The King
+Music: tense medieval drums
+Background sound: crowd murmur
+Crowd: Townsfolk (nobles in fine gowns and capes, knights in shining armor, and commoners in simple tunics, all cheerful cartoon people)
+Prop: Rapier
+Prop: Greatsword (a huge, heavy, battle-worn greatsword)
+Action: Sir Garrick holds his greatsword
+SFX: crowd murmur
+The courtyard was packed. Nobles, knights, and commoners alike gathered to witness the clash.
+Enter: Darling Danielle
+Action: Darling Danielle holds her rapier
+Across from Danielle stood Sir Garrick, a towering brute of a knight clad in thick, battle-worn armor. His sword was twice the size of her rapier, and his glare could melt steel.
+Sir Garrick (scoffing): You? They send a lady to fight in the prince's place?
+Darling Danielle (smiling sweetly): Oh, how rude. Did you not receive the memo? I'm not just any lady. I'm the one who's going to win.
+SFX: crowd applause
+The crowd cheered.
+Sir Garrick (growling): Enough talk. Let's see if you can match steel with steel.
+SFX: trumpet fanfare
+With a signal from the king, the duel began.
+
+Scene 3: Grace vs. Strength
+Room: Velmoria Castle Courtyard
+Here: Darling Danielle, Sir Garrick, The King
+Music: playful sword fight
+Background sound: crowd murmur
+Crowd: Townsfolk
+Prop: Rapier
+Prop: Greatsword
+Action: Darling Danielle holds her rapier
+Action: Sir Garrick holds his greatsword
+SFX: sword swoosh
+Action: Sir Garrick swings his greatsword
+Garrick swung his massive blade with enough force to break stone. Danielle, ever the elegant strategist, sidestepped with ease, her rapier flashing like lightning.
+SFX: sword clash
+Action: Darling Danielle dances
+She danced around him, delivering precise, calculated strikes, forcing him to exhaust himself.
+Darling Danielle (teasing): My, my. Are you trying to duel me or cut down a tree?
+SFX: whoosh
+Action: Darling Danielle spins
+Garrick roared in frustration. He lunged, only to find empty air as Danielle spun away with perfect balance.
+SFX: metal clatter
+Action: Darling Danielle knocks the greatsword out of Sir Garrick's hands
+With one swift motion, she disarmed him, sending his sword clattering to the ground.
+SFX: crowd applause
+The crowd erupted in cheers.
+Darling Danielle (firm): Yield.
+Danielle pointed her rapier at his chest.
+Garrick, breathing hard, glared, then sighed. He knew he had lost.
+Sir Garrick (defeated): I yield.
+
+Scene 4: Honor Restored
+Room: Velmoria Castle Courtyard
+Here: Darling Danielle, Sir Garrick, The King
+Music: triumphant royal celebration
+Background sound: crowd murmur
+Crowd: Townsfolk
+Prop: Rapier
+Action: Darling Danielle holds her rapier
+SFX: trumpet fanfare
+The king rose, his voice proud.
+The King (proud): Velmoria's honor remains intact! Lady Danielle has proven that grace, skill, and courage triumph over brute force!
+SFX: crowd applause
+Darling Danielle (playful): Oh, stop, you're making me blush.
+Action: Darling Danielle bows
+Danielle gave a playful bow.
+She turned to Garrick, offering him a gracious smile.
+Darling Danielle (gracious): No hard feelings?
+The defeated knight chuckled.
+Sir Garrick (chuckling): You fight well. Better than any warrior I've faced.
+Darling Danielle (smirking): Well, of course. But thank you.
+She helped him to his feet, proving that true honor is not just in victory, but in respect.
+Enter: Prince Eldric
+As the kingdom celebrated, Prince Eldric approached her, grateful and in awe.
+Prince Eldric (grateful): You saved my throne. Velmoria will always be in your debt.
+Darling Danielle (winking): Oh, darling, let's just call it a favor. Now, where's the royal banquet? I do believe I've worked up an appetite.
+SFX: audience chuckle
+The crowd laughed, the kingdom rejoiced, and Darling Danielle once again proved that a true knight fights not just with skill, but with heart.
+The End. For now.
