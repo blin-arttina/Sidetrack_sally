@@ -1,5 +1,6 @@
 Owner: Blind Art
 Created: 2026-12-24T16:50:00-06:00 (America/Chicago)
+Updated: 2026-12-24T16:55:00-06:00 - Danielle's pregnancy does not show yet
 Copyright: (c) 2026 Blind Art. All rights reserved.
 
 DARLING DANIELLE AND THE DUEL OF HONOR - CHARACTERS AND BACKGROUNDS
@@ -17,7 +18,7 @@ CHARACTERS
 
 1. Darling Danielle (Danielle)
 File name: Darling_Danielle_2.png
-A graceful, charming lady knight, about 28, visibly pregnant
+A graceful, charming lady knight, about 28, slim and athletic (she is pregnant, but it does not show yet)
 Long, curly light brown hair, bright green eyes behind round glasses, a warm confident smile
 Polished silver knight's armor with fine engravings over a flowing lavender gown, a lavender cape
 Witty, playful, fiercely protective and kind
