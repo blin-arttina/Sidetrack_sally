@@ -1,5 +1,6 @@
 Owner: Blind Art
 Created: 2026-12-24T10:30:00-06:00 (America/Chicago)
+Updated: 2026-12-24T16:00:00-06:00 - battle cry sound changed to crowd shouting, grunt sound removed
 Copyright: (c) 2026 Blind Art. All rights reserved.
 
 Scene 1: A Job He Didn't Want
@@ -14,7 +15,6 @@ Grumpy Gus sat on a rickety wooden stool outside the Ironhold Fortress, arms cro
 Grumpy Gus (muttering): This is stupid. Why do I always get stuck with the ridiculous jobs?
 The young page, a nervous lad named Pip, shuffled beside him.
 Pip (nervous): Well, sir, because you're the strongest warrior in the kingdom?
-SFX: annoyed grunt
 Grumpy Gus (snorting): Hmph. Strongest, sure. Smartest? Maybe not, since I agreed to this nonsense.
 The nonsense in question was defending Ironhold against an impending siege. A horde of raiders had been seen moving toward the fortress, and the kingdom had called in its most stubborn, battle-hardened warrior to hold the line.
 Gus hated nonsense. But he hated losing more.
@@ -34,7 +34,7 @@ Prop: Greatsword (a huge steel greatsword with a leather-wrapped handle)
 Action: Grumpy Gus holds his greatsword
 SFX: war horn
 The sun barely peeked through the storm clouds when the first war horns echoed across the valley.
-SFX: battle cry
+SFX: crowd shouting
 Gus stood at the fortress gate, massive greatsword resting on his shoulder, watching as a horde of raiders charged forward, weapons raised.
 Pip (scared): There's so many of them.
 Grumpy Gus (unimpressed): They're just men. Men bleed.
@@ -45,7 +45,7 @@ Gus didn't move from the fortress gate. He was the fortress gate.
 SFX: sword clash
 Steel clashed against steel, arrows bounced off his battered armor, and still, Gus refused to fall.
 Behind him, the soldiers of Ironhold fought with renewed courage. If Gus could hold the line, so could they.
-SFX: battle cry
+SFX: crowd shouting
 Grumpy Gus (roaring): Come on then! I haven't got all day!
 
 Scene 3: The Moment That Changed Everything
