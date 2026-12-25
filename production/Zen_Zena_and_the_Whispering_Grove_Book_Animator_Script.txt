@@ -9,6 +9,7 @@ Music: calm meditation
 Background sound: night forest
 Prop: Cane (a white ash wood walking cane with softly glowing blue runes carved along it)
 Action: Zen Zena holds her cane
+Action: Zen Zena sits in meditation
 SFX: magic chime
 Zen Zena and the Whispering Grove. A tale of wisdom, balance, and the magic of nature. A Sidetrack Sally and Friends adventure.
 Deep in the heart of the Evershade Woods, where the trees hummed with ancient power and rivers glowed with starlight, Zen Zena sat in quiet meditation.
@@ -17,6 +18,7 @@ But something was wrong. The forest's song trembled with fear.
 Zen Zena (calm): The spirits are restless. Something is coming.
 SFX: wind gust
 A sudden gust of wind carried the scent of burning bark.
+Action: Zen Zena stands up
 Zen Zena (dry): Well... there goes my peaceful evening.
 Exit: Zen Zena (right)
 
