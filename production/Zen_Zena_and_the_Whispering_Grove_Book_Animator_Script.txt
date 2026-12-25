@@ -53,7 +53,7 @@ The wind howled, the roots trembled, and rivers surged with light.
 Action: Shadeborn Druid casts a purple spell
 The druid lashed out with shadowy vines, but Zena moved like water. Flowing, unbroken, serene.
 SFX: magic sparkle
-Her fingers traced glowing golden sigils in the air, a sparkling spell, and the earth responded.
+Zena's fingers traced glowing golden sigils in the air, a sparkling spell, and the earth responded.
 Golden vines erupted from the soil, wrapping around the druid's limbs, holding him fast.
 Zen Zena (serene): You force your will upon nature, but nature does not bow. It breathes. It sings. It grows.
 Shadeborn Druid (shouting): You cannot stop me!
@@ -69,7 +69,7 @@ Here: Zen Zena
 Music: peaceful harp
 Background sound: night crickets
 Prop: Cane
-Prop: Fireflies (three tiny floating fireflies glowing warm gold)
+Prop: Fireflies (three tiny round glowing golden lights, like little stars, no bugs or faces)
 Action: Zen Zena holds her cane
 SFX: magic chime
 Silence fell. Then the forest exhaled.
