@@ -1,0 +1,81 @@
+Owner: Blind Art
+Created: 2026-12-24T21:45:00-06:00 (America/Chicago)
+Copyright: (c) 2026 Blind Art. All rights reserved.
+
+Scene 1: The Cursed Melody
+Room: Midnight Kingdom Stage
+Here: Dark Dan
+Music: acoustic guitar
+Background sound: night crickets
+Prop: Lute (an old wooden lute with a long neck and strings that glow faintly blue)
+Action: Dark Dan holds his lute
+SFX: guitar strum
+Dark Dan and the Song of Shadows. A tale of music, passion, and unbreakable loyalty. A Sidetrack Sally and Friends adventure.
+In the heart of the Midnight Kingdom, where the skies were always ink-black and the streets pulsed with the glow of enchanted lanterns, Dark Dan sat on the edge of a crumbling stage, his spectral lute resting in his lap.
+SFX: magic sparkle
+His icy blue eyes flickered under the dim lights as he plucked a slow, haunting melody, one that made the air shimmer with blue flames. His music wasn't just sound. It was magic, woven into every note, humming through everyone who dared to listen.
+Tonight, he played for Seraphina, his beloved, whose soul had been stolen by the Phantom Duke. The only way to bring her back? A forbidden song, locked away in the ruins of the Echoing Cathedral.
+SFX: knuckles crack
+Dark Dan (wry): A song that could shatter the veil between worlds? Sounds like my kind of gig.
+Action: Dark Dan stands up
+He slung his lute over his back and strode into the darkness.
+This was going to get loud.
+Exit: Dark Dan (right)
+
+Scene 2: A Battle in the Cathedral
+Room: Echoing Cathedral
+Here: Dark Dan
+Music: mysterious
+Background sound: spooky wind
+Crowd: Wraiths (silly cartoon wraiths: misty pale-blue floating spirits with wispy tails, big round eyes and wide-open round mouths, more goofy than scary)
+Prop: Lute
+Prop: Sheet Music (a page of ancient, glowing sheet music with old notes, no readable words)
+SFX: footsteps on stone
+Action: Dark Dan holds his lute
+The Echoing Cathedral was a forgotten place, its walls covered in ancient sheet music that whispered as the wind passed through. Dan stepped inside, the click of his boots echoing through the hollow chamber.
+SFX: eerie whispers
+Dark Dan (curious): Let's see. Forbidden melodies, cursed harmonies, ah, there you are.
+SFX: whoosh
+Just as he reached for the Song of Shadows, a chorus of wraiths howled to life. Spectral guardians, their mouths stretched wide, rushed at him like a crashing symphony.
+Dark Dan (sighing): You really don't want me to play this song, huh?
+SFX: guitar strum
+With a wicked grin, he strummed his lute, sending a burst of blue fire across the cathedral. The flames turned into spectral hands, grabbing the wraiths and pulling them into the music itself, trapping them inside an eternal, haunting tune.
+Dark Dan (smug): Told you it was gonna get loud.
+SFX: paper rustle
+Action: Dark Dan grabs the sheet music
+He grabbed the forbidden notes, tucking them into his satchel.
+Dark Dan (determined): Alright, Seraphina. I'm coming for you.
+Exit: Dark Dan (right)
+
+Scene 3: The Phantom Duke's Last Dance
+Room: Phantom Duke's Throne Room
+Here: Phantom Duke
+Music: epic orchestral
+Background sound: torches crackling
+Prop: Lute
+Prop: Glass Sphere (a floating glass sphere with a soft, warm golden light glowing inside it)
+SFX: footsteps on stone
+Enter: Dark Dan
+Action: Dark Dan holds his lute
+Action: the glass sphere glows beside the throne
+The Phantom Duke sat on his iron throne, his bony fingers tapping against the armrest as Dark Dan entered his chamber.
+Phantom Duke (sneering): You dare challenge me, bard? Your love belongs to the void now.
+Dark Dan (cracking his neck): Yeah? Well, the thing about voids is, they don't handle basslines too well.
+SFX: deep bass note
+He strummed his lute, a deep, resounding note that shook the castle walls.
+SFX: earth rumble
+Exit: Phantom Duke (fade)
+The Song of Shadows ignited, filling the air with swirling blue flames. The Phantom Duke shrieked as the melody wrapped around him, twisting and bending his form into a flickering shadow.
+SFX: glass shatter
+Seraphina's soul, trapped in a glass sphere beside the throne, shattered free, glowing with warmth.
+Enter: Seraphina
+Dan caught her as she stumbled into his arms.
+Dark Dan (gentle): Hey, sweetheart. Miss me?
+Seraphina (whispering): I knew you'd come.
+Dark Dan (smirking): Yeah, well. I'm not great at letting things go.
+As the Phantom Duke's final note faded into nothing, Dan and Seraphina stepped into the night, together once more.
+Exit: Dark Dan (right)
+Exit: Seraphina (right)
+His music had brought her back.
+And this time, he wouldn't let the world take her away again.
+The End. For now.
