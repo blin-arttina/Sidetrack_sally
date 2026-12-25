@@ -1,0 +1,81 @@
+Owner: Blind Art
+Created: 2026-12-25T07:15:00-06:00 (America/Chicago)
+Copyright: (c) 2026 Blind Art. All rights reserved.
+
+Scene 1: A Forest in Peril
+Room: Evershade Woods
+Here: Zen Zena
+Music: calm meditation
+Background sound: night forest
+Prop: Cane (a white ash wood walking cane with softly glowing blue runes carved along it)
+Action: Zen Zena holds her cane
+SFX: magic chime
+Zen Zena and the Whispering Grove. A tale of wisdom, balance, and the magic of nature. A Sidetrack Sally and Friends adventure.
+Deep in the heart of the Evershade Woods, where the trees hummed with ancient power and rivers glowed with starlight, Zen Zena sat in quiet meditation.
+Her silver hair shimmered softly in the moonlight as she rested upon the Rune of Balance carved into the earth.
+But something was wrong. The forest's song trembled with fear.
+Zen Zena (calm): The spirits are restless. Something is coming.
+SFX: wind gust
+A sudden gust of wind carried the scent of burning bark.
+Zen Zena (dry): Well... there goes my peaceful evening.
+Exit: Zen Zena (right)
+
+Scene 2: The Corruption Spreads
+Room: Shadowed Clearing
+Here: Shadeborn Druid
+Music: dark mysterious
+Background sound: spooky wind
+Prop: Cane
+SFX: footsteps on leaves
+Enter: Zen Zena
+Action: Zen Zena holds her cane
+Moving gracefully through the trees, Zena followed the scent of decay. The whispers of the forest grew louder, pleading for her aid.
+In a clearing ahead, darkness coiled around the roots. Vines blackened, and leaves turned to ash.
+At its center stood a towering Shadeborn Druid, his body wreathed in creeping vines pulsing with dark magic.
+Zen Zena (firm): You do not belong here.
+Shadeborn Druid (sneering): And yet, I thrive. The balance you worship is an illusion. Power belongs to those who take it.
+Zena placed her palm against a trembling oak, feeling its pain.
+Zen Zena (quiet): Then you leave me no choice.
+SFX: deep rumble
+The air thickened. The forest prepared to fight beside her.
+
+Scene 3: The Dance of Nature
+Room: Shadowed Clearing
+Here: Zen Zena, Shadeborn Druid
+Music: epic orchestral
+Background sound: spooky wind
+Prop: Cane
+Action: Zen Zena holds her cane
+SFX: magic whoosh
+With a graceful sweep of her arms, Zena called upon the ancient forces of the grove, casting a golden spell.
+SFX: earth rumble
+The wind howled, the roots trembled, and rivers surged with light.
+Action: Shadeborn Druid casts a purple spell
+The druid lashed out with shadowy vines, but Zena moved like water. Flowing, unbroken, serene.
+SFX: magic sparkle
+Her fingers traced glowing golden sigils in the air, a sparkling spell, and the earth responded.
+Golden vines erupted from the soil, wrapping around the druid's limbs, holding him fast.
+Zen Zena (serene): You force your will upon nature, but nature does not bow. It breathes. It sings. It grows.
+Shadeborn Druid (shouting): You cannot stop me!
+Zen Zena (calm): Oh, I already have.
+She pressed her hand to the earth, whispering the final chant.
+SFX: earth rumble
+Exit: Shadeborn Druid (fade)
+The ground opened, reclaiming the corrupted druid and purifying the darkness into new life.
+
+Scene 4: Harmony Restored
+Room: Healed Grove
+Here: Zen Zena
+Music: peaceful harp
+Background sound: night crickets
+Prop: Cane
+Prop: Fireflies (three tiny floating fireflies glowing warm gold)
+Action: Zen Zena holds her cane
+SFX: magic chime
+Silence fell. Then the forest exhaled.
+Flowers bloomed where corruption had spread. Fireflies flickered like tiny stars.
+The trees whispered their gratitude as balance returned to the Evershade.
+Zen Zena (peaceful): Peace once more... for now.
+She smiled, breathing deeply as starlight filtered through the canopy.
+Balance was not a destination. It was a journey. And Zen Zena would walk that path for as long as the world needed her.
+The End. For now.
