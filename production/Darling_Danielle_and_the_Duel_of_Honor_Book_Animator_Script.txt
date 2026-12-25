@@ -6,14 +6,14 @@ Scene 1: A Royal Invitation
 Room: Velmoria Castle Hall
 Here: Darling Danielle
 Music: elegant medieval court
-Background sound: castle hall ambience
+Background sound: fireplace crackle
 Prop: Royal Letter (a rolled-open parchment letter with a red royal wax seal, no readable words)
 Prop: Rapier (an elegant thin silver rapier sword with a swept golden hilt)
 SFX: trumpet fanfare
 Darling Danielle and the Duel of Honor. A tale of chivalry, courage, and charm. A Sidetrack Sally and Friends adventure.
 The sun cast golden light over the Kingdom of Velmoria, where banners of silver and gold fluttered in the breeze.
 Action: Darling Danielle reads the royal letter
-SFX: paper unroll
+SFX: paper rustle
 Lady Darling Danielle, the kingdom's most graceful, charismatic, and fiercely protective knight, adjusted the engravings on her polished armor as she read the message in her hand.
 A royal seal. An urgent request. A duel of honor.
 The message said that Sir Garrick, the Unyielding, had challenged Prince Eldric to a duel for the throne. But the prince was untrained in combat. The honor of the kingdom rested upon her blade. Would she fight in his stead?
