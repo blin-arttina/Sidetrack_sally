@@ -45,3 +45,8 @@ On 2026-12-24, Darling Danielle and the Duel of Honor was made ready for Book An
 On 2026-12-24, Dark Dan and the Song of Shadows was made ready for Book Animator 2.15: `production/Dark_Dan_and_the_Song_of_Shadows_Book_Animator_Script.txt` (section 1) and `production/Dark_Dan_and_the_Song_of_Shadows_Design_List.txt` (section 2, with `images/characters/Dark_Dan_Bright.png` as Dan's design picture). Spooky but friendly for kids: goofy wraiths that fade into the music, blue fire from Dan's lute, the Phantom Duke fading into shadow, and Seraphina's glass sphere shattering to set her free.
 
 On 2026-12-25, Zen Zena and the Whispering Grove was made ready for Book Animator 2.15: `production/Zen_Zena_and_the_Whispering_Grove_Book_Animator_Script.txt` (section 1) and `production/Zen_Zena_and_the_Whispering_Grove_Design_List.txt` (section 2, with `images/characters/Zen_Zena.png` as Zena's design picture). Zena carries her white ash cane with glowing runes; golden and purple spells, the Shadeborn Druid fading into the earth, and glowing fireflies in the healed grove.
+
+## Creative Callie and the Painted Portal (2026-12-25)
+- Book Animator script: production/Creative_Callie_and_the_Painted_Portal_Book_Animator_Script.txt
+- Design list: production/Creative_Callie_and_the_Painted_Portal_Design_List.txt (uses images/characters/Creative_Callie.png)
+- Needs Book Animator 2.19 or newer (big props: canvas, portal, masterpiece).
