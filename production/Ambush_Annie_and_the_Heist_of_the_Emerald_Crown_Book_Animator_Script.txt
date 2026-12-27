@@ -5,12 +5,11 @@ Copyright: (c) 2026 Blind Art. All rights reserved.
 Scene 1: The Impossible Job
 Room: Tavern
 Here: Ambush Annie, Vance Blackwater
-Music: medieval tavern
-Background sound: tavern chatter
+Music: triumphant happy
+Background sound: crowd chatter
 Crowd: Tavern Patrons (cheerful townsfolk with mugs, sitting and chatting)
 Prop: Table (a sturdy wooden tavern table seen from the front, with two pewter mugs)
 Prop: Buttered Roll (a golden buttered bread roll)
-Action: Ambush Annie holds a buttered roll
 Ambush Annie and the Heist of the Emerald Crown. A tale of strategy, stealth, and unmatched cunning. A Sidetrack Sally and Friends adventure.
 In the heart of Ravenspire, a city where danger lurked in every alley, Ambush Annie sat in the back of a dimly lit tavern, munching on a buttered roll.
 She listened as Vance Blackwater, a nervous noble turned thief, stammered through his proposal.
@@ -26,7 +25,7 @@ Ambush Annie (confident): Alright, Blackwater. You got a job. Now sit back and l
 Scene 2: The Setup
 Room: Castle at Night
 Here: Ambush Annie
-Music: sneaky stealth
+Music: mysterious magical
 Background sound: night crickets
 Annie never rushed a job. Patience was her real weapon.
 For days, she watched the castle: the guards' schedules, the weak points, and where the servants smuggled in midnight snacks.
@@ -45,7 +44,7 @@ She smiled sweetly as she passed the Royal Treasurer, knowing exactly what would
 Scene 3: The Heist in Motion
 Room: Royal Vault
 Here: Ambush Annie
-Music: suspense heist
+Music: mysterious magical
 Crowd: Guards (palace guards in shining armor with blue tabards)
 Prop: Tray
 Prop: Emerald Crown (a gold crown set with big glowing green emeralds, resting on a small stone pedestal)
@@ -71,7 +70,7 @@ Exit: Royal Treasurer (right)
 
 Scene 4: The Great Escape
 Room: Palace Corridor
-Music: action chase
+Music: epic
 Enter: Ambush Annie (left)
 Annie had precisely five minutes before anyone figured out what happened.
 SFX: running footsteps
@@ -102,15 +101,15 @@ Ambush Annie (proud): Another day, another crown.
 Scene 5: The Legend Grows
 Room: Tavern Morning
 Here: Ambush Annie, Vance Blackwater
-Music: happy medieval
-Background sound: tavern chatter
+Music: triumphant happy
+Background sound: crowd chatter
 Crowd: Tavern Patrons (cheerful townsfolk with mugs, sitting and chatting)
 Prop: Table (a sturdy wooden tavern table seen from the front, with two pewter mugs)
 Prop: Gold Coins (a small shiny pile of gold coins)
 Prop: Velvet Pouch (a small purple velvet pouch with a golden drawstring)
 Action: Ambush Annie sits at the table
 By morning, the entire city buzzed with tales of the daring heist.
-The king raged. The nobles panicked. And in the back of a cozy tavern, Ambush Annie counted her gold, the Emerald Crown now safely in a velvet pouch.
+The king raged. The nobles panicked. And in the back of a cozy tavern, Ambush Annie counted her gold coins, the Emerald Crown now safely in a velvet pouch.
 Vance Blackwater shook his head in amazement.
 Vance Blackwater (amazed): You're insane, you know that?
 Annie smirked.
