@@ -1,0 +1,123 @@
+Owner: Blind Art
+Created: 2026-12-27T13:15:00-06:00 (America/Chicago)
+Copyright: (c) 2026 Blind Art. All rights reserved.
+
+Scene 1: The Impossible Job
+Room: Tavern
+Here: Ambush Annie, Vance Blackwater
+Music: medieval tavern
+Background sound: tavern chatter
+Crowd: Tavern Patrons (cheerful townsfolk with mugs, sitting and chatting)
+Prop: Table (a sturdy wooden tavern table seen from the front, with two pewter mugs)
+Prop: Buttered Roll (a golden buttered bread roll)
+Action: Ambush Annie holds a buttered roll
+Ambush Annie and the Heist of the Emerald Crown. A tale of strategy, stealth, and unmatched cunning. A Sidetrack Sally and Friends adventure.
+In the heart of Ravenspire, a city where danger lurked in every alley, Ambush Annie sat in the back of a dimly lit tavern, munching on a buttered roll.
+She listened as Vance Blackwater, a nervous noble turned thief, stammered through his proposal.
+Vance Blackwater (nervous, whispering): The Emerald Crown. Locked away in the king's vault. Impenetrable defenses. Magic wards. A heist so impossible... well, only the best could pull it off.
+Annie licked her fingers and smirked.
+Ambush Annie (smug): And let me guess, you came to me 'cause I'm the best?
+Vance Blackwater (hesitant): Well... you're the only one reckless enough to try.
+Annie chuckled, leaning back in her chair.
+Ambush Annie (playful): I prefer the term "strategically unpredictable."
+She cracked her knuckles.
+Ambush Annie (confident): Alright, Blackwater. You got a job. Now sit back and let me work.
+
+Scene 2: The Setup
+Room: Castle at Night
+Here: Ambush Annie
+Music: sneaky stealth
+Background sound: night crickets
+Annie never rushed a job. Patience was her real weapon.
+For days, she watched the castle: the guards' schedules, the weak points, and where the servants smuggled in midnight snacks.
+Ambush Annie (thoughtful): Every fortress has a soft spot. This one's got a dozen.
+Her plan? A perfect ambush.
+She wouldn't break in. She'd let the vault open itself.
+Room: Grand Hall
+Crowd: Nobles (fancy lords and ladies in rich gowns and coats, feasting and laughing)
+Prop: Tray (a shiny silver serving tray piled with sweet pastries)
+Action: Ambush Annie holds the tray
+That night, as the nobles feasted in the grand hall, Annie disguised herself as a palace servant, carrying a tray of sweet pastries.
+But under the tray? A set of enchanted smoke bombs, wrapped neatly in silk napkins.
+Enter: Royal Treasurer (right)
+She smiled sweetly as she passed the Royal Treasurer, knowing exactly what would happen next.
+
+Scene 3: The Heist in Motion
+Room: Royal Vault
+Here: Ambush Annie
+Music: suspense heist
+Crowd: Guards (palace guards in shining armor with blue tabards)
+Prop: Tray
+Prop: Emerald Crown (a gold crown set with big glowing green emeralds, resting on a small stone pedestal)
+Action: Ambush Annie holds the tray
+The vault would only open at midnight, when the treasurer performed his daily security check.
+Annie just needed to be there when he did.
+SFX: heavy door open
+Enter: Royal Treasurer (right)
+So when the treasurer entered the vault, she dropped the tray, and in an instant, the room filled with thick, enchanted fog.
+Weather: smoke
+SFX: whoosh
+Ambush Annie (playful): Whoops!
+She called out, melting into the smoke.
+The guards panicked, shouting and fumbling in the dark.
+Annie moved like a shadow, slipping through their ranks until she reached the vault's heart, where the Emerald Crown rested on a pedestal.
+Action: Ambush Annie holds the Emerald Crown
+Ambush Annie (whispering, delighted): Oh, you are gorgeous.
+Exit: Ambush Annie (fade)
+She whispered, tucking the Emerald Crown into her satchel.
+Weather: off
+Then, just as the smoke began to clear, she was gone.
+Exit: Royal Treasurer (right)
+
+Scene 4: The Great Escape
+Room: Palace Corridor
+Music: action chase
+Enter: Ambush Annie (left)
+Annie had precisely five minutes before anyone figured out what happened.
+SFX: running footsteps
+She sprinted through the palace corridors, dodging patrols, slipping through hidden passageways, and making her way toward the exit.
+Room: Ballroom
+Crowd: Guards (palace guards in shining armor with blue tabards)
+Prop: Grapple Hook (a tiny brass clockwork grappling hook gadget with a coiled rope)
+Then... trouble. Guards poured into the ballroom.
+Enter: Guard Captain (right)
+A captain of the guard spotted her.
+Guard Captain (angry, shouting): You! Stop!
+Annie sighed.
+Ambush Annie (sarcastic): Guess I gotta work for this one.
+Action: Ambush Annie holds the grapple hook
+She whipped around, pulling a tiny clockwork gadget from her belt. A spring-loaded grapple hook.
+SFX: grappling hook launch
+With one quick flick, she shot it toward the chandelier above, hoisting herself into the air just as the guards lunged.
+Ambush Annie (cheeky, calling down): Hate to run, but I got places to be!
+SFX: glass shatter
+Exit: Ambush Annie (right)
+Exit: Guard Captain (right)
+She swung through the ballroom and crashed through a stained-glass window.
+Room: Rooftop at Night
+Enter: Ambush Annie (left)
+She landed perfectly on a waiting rooftop, and dusted herself off, grinning.
+Ambush Annie (proud): Another day, another crown.
+
+Scene 5: The Legend Grows
+Room: Tavern Morning
+Here: Ambush Annie, Vance Blackwater
+Music: happy medieval
+Background sound: tavern chatter
+Crowd: Tavern Patrons (cheerful townsfolk with mugs, sitting and chatting)
+Prop: Table (a sturdy wooden tavern table seen from the front, with two pewter mugs)
+Prop: Gold Coins (a small shiny pile of gold coins)
+Prop: Velvet Pouch (a small purple velvet pouch with a golden drawstring)
+Action: Ambush Annie sits at the table
+By morning, the entire city buzzed with tales of the daring heist.
+The king raged. The nobles panicked. And in the back of a cozy tavern, Ambush Annie counted her gold, the Emerald Crown now safely in a velvet pouch.
+Vance Blackwater shook his head in amazement.
+Vance Blackwater (amazed): You're insane, you know that?
+Annie smirked.
+Ambush Annie (smug): Maybe. But you can't argue with results.
+SFX: coin toss
+She tossed a coin to the tavern keeper and stood.
+Ambush Annie (confident): Now, if you'll excuse me, I have a reputation to maintain.
+Exit: Ambush Annie (fade)
+With a flick of her cloak, Ambush Annie slipped away into the streets, off to plan her next impossible job.
+The end... for now.

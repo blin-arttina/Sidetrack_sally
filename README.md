@@ -50,3 +50,8 @@ On 2026-12-25, Zen Zena and the Whispering Grove was made ready for Book Animato
 - Book Animator script: production/Creative_Callie_and_the_Painted_Portal_Book_Animator_Script.txt
 - Design list: production/Creative_Callie_and_the_Painted_Portal_Design_List.txt (uses images/characters/Creative_Callie.png)
 - Needs Book Animator 2.19 or newer (big props: canvas, portal, masterpiece).
+
+## Ambush Annie and the Heist of the Emerald Crown (2026-12-27)
+- Book Animator script: production/Ambush_Annie_and_the_Heist_of_the_Emerald_Crown_Book_Animator_Script.txt
+- Design list: production/Ambush_Annie_and_the_Heist_of_the_Emerald_Crown_Design_List.txt (uses images/characters/Ambush_Annie.png)
+- Needs Book Animator 2.20 or newer (smoke, grapple rope, sitting at a table).
