@@ -55,3 +55,9 @@ On 2026-12-25, Zen Zena and the Whispering Grove was made ready for Book Animato
 - Book Animator script: production/Ambush_Annie_and_the_Heist_of_the_Emerald_Crown_Book_Animator_Script.txt
 - Design list: production/Ambush_Annie_and_the_Heist_of_the_Emerald_Crown_Design_List.txt (uses images/characters/Ambush_Annie.png)
 - Needs Book Animator 2.20 or newer (smoke, grapple rope, sitting at a table).
+
+## The Enchanted Ball: A Gathering of Heroes (2026-12-27)
+- Story: The enchanted ball.txt (complete copy from the notepad backup on Google Drive)
+- Book Animator script: production/The_Enchanted_Ball_A_Gathering_of_Heroes_Book_Animator_Script.txt
+- Design list: production/The_Enchanted_Ball_A_Gathering_of_Heroes_Design_List.txt (the eight heroes written exactly as in their own stories, plus Queen Karen)
+- Needs Book Animator 2.23 or newer: it brings the heroes' puppets and voices in from the saved stories by itself.

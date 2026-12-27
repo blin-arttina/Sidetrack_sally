@@ -1,0 +1,125 @@
+Owner: Blind Art
+Created: 2026-12-27T16:30:00-06:00 (America/Chicago)
+Copyright: (c) 2026 Blind Art. All rights reserved.
+
+Scene 1: The Royal Invitations
+Room: Realm of Harmony
+Here: Sidetrack Sally, Skater Skip, Dark Dan, Darling Danielle, Creative Callie, Zen Zena, Grumpy Gus, Ambush Annie
+Music: uplifting fantasy
+Background sound: birds singing
+Prop: Invitation (a golden royal invitation envelope sealed with shimmering purple wax)
+Action: Sidetrack Sally holds the invitation
+The Enchanted Ball. A Gathering of Heroes. A tale of unity, mystery, and courage. A Sidetrack Sally and Friends adventure.
+In the radiant Realm of Harmony, eight extraordinary heroes received gilded envelopes sealed in shimmering wax.
+Each invitation bore the crest of Queen Karen, ruler of the Crystal Palace, and beneath her elegant calligraphy, a faint plea for help.
+Sidetrack Sally (excited): A royal ball? Oh! Maybe it's about tea! Or magic! Or tea with magic!
+Skater Skip (grinning): If there's a dance floor, I'm bringing wheels.
+Dark Dan (dry): If there's music, I'll bring something louder.
+Darling Danielle (proper): Manners, everyone. It's an honor, not a competition.
+Creative Callie (dreamy): Hmm. I can already picture the color palette. Royal gold, maybe a little moonlight silver...
+Zen Zena (calm, serious): The forest whispered of imbalance. If the Queen calls, the world may be shifting again.
+Grumpy Gus (grumbling): Bah. If I have to dance, someone's getting stepped on.
+Ambush Annie (smirking): Relax, Gus. I'll steal us a good excuse to leave early.
+Exit: Sidetrack Sally (right)
+Exit: Skater Skip (right)
+Exit: Dark Dan (right)
+Exit: Darling Danielle (right)
+Exit: Creative Callie (right)
+Exit: Zen Zena (right)
+Exit: Grumpy Gus (right)
+Exit: Ambush Annie (right)
+And so, with curiosity, courage, and varying degrees of enthusiasm, the heroes set out for the Crystal Palace.
+
+Scene 2: The Gathering at the Palace
+Room: Crystal Palace Hall
+Here: Sidetrack Sally, Skater Skip, Dark Dan, Darling Danielle, Creative Callie, Zen Zena, Grumpy Gus, Ambush Annie
+Music: mysterious magical
+The Crystal Palace shimmered like a dream, its grand hall bathed in light that seemed to hum with life.
+Enter: Queen Karen (right)
+The Queen greeted them, her smile polite, but her eyes betrayed worry.
+Queen Karen (worried, gracious): Brave heroes, thank you for coming. The Heartlight Crystal, the source of our realm's harmony, is fading. Tonight's ball hides a darker purpose. I need your help to restore it before midnight.
+Darling Danielle (determined): You can count on us, Your Majesty. We stand united.
+Grumpy Gus (grumbling): United, sure. But can we stand near the buffet first?
+Sidetrack Sally (excited): Ooh! Snacks! Wait... what were we fixing again?
+Dark Dan (dry): The crystal, Sally. Not the catering.
+Creative Callie (excited): If the crystal's losing color, maybe it's losing emotion. I can paint it back to life!
+Zen Zena (calm): No. Its balance must be restored through resonance, not pigment.
+Skater Skip (eager): Or speed. If we can spin up enough energy, maybe we can recharge it!
+Ambush Annie (sly): Or we can sneak in, find the real cause, and avoid setting anything on fire. Looking at you, Dan.
+Dark Dan (smirking): No promises.
+The Queen nodded, trusting the strange team of misfits to act before midnight's final chime.
+Exit: Queen Karen (right)
+
+Scene 3: Shadows in the Ballroom
+Room: Crystal Ballroom
+Here: Sidetrack Sally, Skater Skip, Dark Dan, Darling Danielle, Creative Callie, Zen Zena, Grumpy Gus, Ambush Annie
+Music: mysterious magical
+Crowd: Nobles (elegant lords and ladies in sparkling ball gowns and coats, dancing)
+Music swelled as the nobles danced under chandeliers of starlight, unaware of the danger.
+Beneath the floor, the Heartlight pulsed weakly, its glow smothered by a creeping shadow.
+Zen Zena (serious, quiet): The corruption is near. Can you feel it?
+Creative Callie (worried): Yes. It's dulling the colors, bleeding them to gray.
+Ambush Annie (whispering, confident): Two guards by the stairwell. Give me ten seconds.
+Exit: Ambush Annie (fade)
+Annie slipped into the crowd, her cloak shimmering as she slipped past the guards unseen.
+SFX: door unlock click
+Moments later, the door to the lower vault clicked open.
+Grumpy Gus (impressed): You know, I'm starting to like her methods.
+Skater Skip (excited): Race you to the bottom!
+Room: Crystal Vault
+Weather: shadow
+Music: epic
+Prop: Heartlight Crystal (a large floating crystal, dim and pale violet, with a faint weak glow)
+Prop: Lute (a dark wooden lute with silver strings and faint blue glowing runes)
+Prop: Sword (a slim polished silver sword with a lavender hilt)
+Prop: Paintbrush (a slim wooden paintbrush with a glowing golden tip)
+Enter: Ambush Annie (left)
+Skip darted down the spiral ramp, his runes sparking light.
+Action: Darling Danielle holds the sword
+Danielle followed, sword drawn but calm.
+Darling Danielle (calm, steady): Remember, heroes. Grace under pressure.
+Action: Dark Dan holds the lute
+In the vault's center, the corrupted Heartlight Crystal throbbed like a dying sun. Dark Dan stepped forward, lute in hand.
+Dark Dan (determined): Every curse has a counterpoint. Let's make some noise.
+Action: Creative Callie holds the paintbrush
+SFX: magic chime
+His melody joined the hum of Zena's chanting, the rhythm of Skip's skates, and the shimmer of Callie's glowing brush.
+The magic of their friendship intertwined, harmony forged from chaos.
+Sidetrack Sally (delighted): Oh wow! It's like a light show! I love this part!
+Weather: off
+SFX: magic whoosh
+The Heartlight Crystal blazed, banishing the shadows in a wave of brilliant sound and color.
+
+Scene 4: Harmony Restored
+Room: Crystal Vault
+Here: Sidetrack Sally, Skater Skip, Dark Dan, Darling Danielle, Creative Callie, Zen Zena, Grumpy Gus, Ambush Annie
+Music: dreamy whimsical
+Prop: Heartlight Crystal (a large floating crystal, bright glowing gold and rose, shining warmly)
+When the light faded, the Heartlight Crystal floated once more in perfect balance, its glow steady and warm.
+Enter: Queen Karen (right)
+The Queen's voice trembled with relief.
+Queen Karen (relieved, grateful): You've done it. The realm is safe again.
+Dark Dan (proud): All in a night's work.
+Skater Skip (happy): Best party ever.
+Ambush Annie (playful): And I didn't even steal anything... this time.
+Room: Crystal Ballroom
+Crowd: Nobles (elegant lords and ladies in sparkling ball gowns and coats, dancing)
+Music: triumphant happy
+Prop: Cake (a fancy little pink frosted cake with a cherry on top)
+Action: Grumpy Gus holds the cake
+Grumpy Gus (gruff, sly): You sure? Because I'm stealing this cake.
+Creative Callie (amused): I'd call that artistic expression, Gus.
+Darling Danielle (warm): What matters is we stood together. Not for fame, but for harmony.
+Zen Zena (peaceful): Balance has been restored... and so has peace.
+Sidetrack Sally (hopeful): Does that mean we can dance now?
+Laughter filled the hall as the nobles cheered and music returned, real, joyful, and alive.
+Action: Sidetrack Sally dances
+Action: Skater Skip dances
+Action: Dark Dan dances
+Action: Darling Danielle dances
+Action: Creative Callie dances
+Action: Zen Zena dances
+Action: Grumpy Gus dances
+Action: Ambush Annie dances
+The eight heroes, each so different, danced together beneath the starlit chandeliers.
+The Queen smiled. The world was safe... for now.
