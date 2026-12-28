@@ -1,0 +1,68 @@
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document http://www.reportlab.com
+1 0 obj
+<<
+/F1 2 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/Contents 7 0 R /MediaBox [ 0 0 612 792 ] /Parent 6 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+4 0 obj
+<<
+/PageMode /UseNone /Pages 6 0 R /Type /Catalog
+>>
+endobj
+5 0 obj
+<<
+/Author (\(anonymous\)) /CreationDate (D:20251107012951+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20251107012951+00'00') /Producer (ReportLab PDF Library - www.reportlab.com) 
+  /Subject (\(unspecified\)) /Title (\(anonymous\)) /Trapped /False
+>>
+endobj
+6 0 obj
+<<
+/Count 1 /Kids [ 3 0 R ] /Type /Pages
+>>
+endobj
+7 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1869
+>>
+stream
+GatU4?#SIU'Re<2\F[Vr%Se@mEmf7E6^g&AY^EO[YcWiX5YK]E)i7Nc.\?Y</nm>h$q"c3(^UUScm<rIcT.=8"S<#Vs0MoRS%t)O+bUFQ.gY1!(m8[%,tD=&_Y2*Xf5MMFo^L7`^!Rt.UL0&F*T>I_ks_Fqh=^K\JUMOr5&(PEq:3)[o'uY;=.#Ue?[m[r+o,[RQZjP/h^-D2(>`?Qb\lTFGIOauq$b@UFtOm1/"aN^[Zu(*4YVTiMJjjur*Ak-O7+,e_)t`119f^aLYl4V`>WWj62_NUpIFK:`A>'>&k5GPL0to&M^UUqVIAt<BCXI"Q^:h`DedPG.9t%*jE3J7($!.`>@`XnS`M3gbKJ]sV3mAP(.0ZTAcrHB"f@#=+rDbJnS6c\1QGdJF-,J8J7]8O>Z:$EMH7fW#&Z75X$m^r3fB"]LpS!OWC5&BL*"!P>8&tV1Vd'flera=0<:fJUDb>V>nLp$Xg>rdM<a9?=%m+R2"4o%rB*N"O=2G42d?^1hlu3\eBQmm)\59Cr.S_,MbHniUFfom?^'(c6e)X]jL#5`Sl&U0D.Olm'pl;aVMDjK1CkZ=rl@q:'2T)7V^gnL@Ks3]C/(4qBp9_j'H1)RUt2njKH/Yi%FM&FFTUIGB7G$_UK1UW`t%R:`Hs`3`]NnBX81kL;b.Wr*t#XU"^gGg,:$P;=&@"50BhG7e#cfU;,B]i_;c7`$I&?SO*j@]*OD\WE%V8`?j`U-D)#.%,AGp7NS,6;WXUVd:W4ZS#PlFI,V[kA<DZ+5aW*oZE2IdcZU>A73U*DDG_fu%)h4<qNb7=nQ=c=u=c$L8M_1g:j9kM`MaDXZ.R*I^eJ?u[E'mN0Tc1aFO_s._C>He-psbL->Ni",OIDu*2e7S;?D4(Dh0?AnpI?SPr+bbl3'8Q`2T!1q'9>;4Za5LI=*d:*\L&0t/]f76:lRTi1M6l:nRB#fM?6e4#$#A[]+<?:K0_-Gd)JMM&@/aaLWV6O`/X_=63<>'XPh+cF4q[K$:FOZ.]]679*n8>;em5@o*[Z/[rFip!`n)O`:S"!35hr(:R$?9CP![o@`:,9Cfo.qHN4o["SKSY=i206c9j(Xb.(j/-i=*KmE/)qJF6K"FgU%+Xjfr*1jjoQGt+BDl5dkGD%Es@aq!j@>A@9<Yhu"AJ(KNE4,*W1T?)M3,DBQ:<6#QY;)"N[h.M-%POj!2S>@YMW%8,tGiZGJ"[t8*qm?>13ggsXE$;QBrn#;3HAGO_PJGZB?RXP4jq#,iQA)S>:[l$m1!&\ib(dW-HE@#)IdGN6%*mU(\<1"B[8eGg3%^K.+$l_421!o!nAd`+J0fTZ+"cMURo]rrc)@[>jO41_2f$>:nh+Qe]4sDt_lR'`g7nJ>5.s8JB;^dUZ/^-um<^54,G2-3NPUkOQ*H;qW4XiFR8"um+hiGc[7*8Fho=*`cmE.I>SLpUe>BEdO*m,i+JC%EbfQQi6(>j#]dBDdLG_5^`eX1:nqm?-1T(ne<cp-K2QQMQfdl_C[b:PmAN"'PCe]>MgBK)H\#$KRCAKaQfn\dQT12#X_#5ST>%(u)C2]oB^5bDLanSZZ]Bua-DlM0TA4mN>.qB1HZjqNTr\J7p.h[pUUninp1Hb'@3V81,K1dN6D.'Sn?Rf\`F'11#:I_LXOqApH[VdS4l/^(l?^IiiY!\i4+Jm"iUZ#ig.tPsJbp3U<2b`Y:XIF"a_7h&al3f5c.P1@\Cf*j6T'M(!>P`pd,@@fW6P>e!fXj_RBZFZpf6k/^B3]5K`*V-iYfs.*QkQ?$"KgQ;Ku+1TEB`0%?P*'eIIjNV&Ytj7`m(jeaJCcUN9aG,p=jV4YSHZl";\nCaA1ZV0Xa":U`7e='g<W9$ZWuePQ~>endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000073 00000 n 
+0000000104 00000 n 
+0000000211 00000 n 
+0000000404 00000 n 
+0000000472 00000 n 
+0000000755 00000 n 
+0000000814 00000 n 
+trailer
+<<
+/ID 
+[<1e6e828b7a37783ca60421ab41b2c7d5><1e6e828b7a37783ca60421ab41b2c7d5>]
+% ReportLab generated PDF document -- digest (http://www.reportlab.com)
+
+/Info 5 0 R
+/Root 4 0 R
+/Size 8
+>>
+startxref
+2774
+%%EOF
