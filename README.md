@@ -61,3 +61,9 @@ On 2026-12-25, Zen Zena and the Whispering Grove was made ready for Book Animato
 - Book Animator script: production/The_Enchanted_Ball_A_Gathering_of_Heroes_Book_Animator_Script.txt
 - Design list: production/The_Enchanted_Ball_A_Gathering_of_Heroes_Design_List.txt (the eight heroes written exactly as in their own stories, plus Queen Karen)
 - Needs Book Animator 2.23 or newer: it brings the heroes' puppets and voices in from the saved stories by itself.
+
+## Sidetrack Sally and the Mysterious Trapdoor (2026-12-28)
+- Story: The mysterious trapdoor.txt
+- Book Animator script: production/Sidetrack_Sally_and_the_Mysterious_Trapdoor_Book_Animator_Script.txt
+- Design list: production/Sidetrack_Sally_and_the_Mysterious_Trapdoor_Design_List.txt (Sally written exactly as in Potion of Focus, so her puppet comes in by itself; new: Guardian, Grandmother, Betrayer)
+- Needs Book Animator 2.25 or newer (Grandmother's echo fades in, the cat disappears behind the tapestry).
