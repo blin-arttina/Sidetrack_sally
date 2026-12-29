@@ -1,5 +1,6 @@
 Owner: Blind Art
 Created: 2026-12-28T18:15:00-06:00 (America/Chicago)
+Updated: 2026-12-28T20:30:00-06:00 - Grandmother renamed Granny Mae with a fuller description, so she can never be mixed up with the Smarty Cats Grandma
 Copyright: (c) 2026 Blind Art. All rights reserved.
 
 SIDETRACK SALLY AND THE MYSTERIOUS TRAPDOOR - CHARACTERS AND BACKGROUNDS
@@ -29,11 +30,11 @@ A long white beard, bushy white eyebrows, wise gray eyes
 Deep blue hooded robes covered in faint silver rune patterns
 Calm, mysterious and gentle
 
-3. Grandmother (Grandma, her grandmother)
-Sally's grandmother, about 75, small and warm
-Silver hair in a soft bun, twinkling blue eyes like Sally's, round spectacles, a gentle smile
-A cozy lavender shawl over a long green dress with an apron
-Wise, loving, and full of secrets
+3. Granny Mae (Sally's grandmother)
+A human woman, not an animal: Sally's grandmother, about 75, small and round, with a kind wrinkled face
+Silver-white hair pinned up in a soft bun, twinkling bright blue eyes just like Sally's, small round gold spectacles, rosy cheeks, a gentle knowing smile
+A cozy knitted lavender shawl over a long forest-green dress with a cream apron, sensible brown shoes
+Wise, loving, and full of secrets; she was once part of the Order of the Echoes
 
 4. Betrayer (The Betrayer)
 A tall, thin man, about 60, once a member of the Order
