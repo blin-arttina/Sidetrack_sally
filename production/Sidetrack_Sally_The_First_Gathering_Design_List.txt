@@ -1,10 +1,11 @@
 Owner: Blind Art
 Created: 2026-12-30T07:00:00-06:00 (America/Chicago)
+Updated: 2026-12-30T08:20:00-06:00 - the eight heroes now wear modern-day clothes; faces, hair and personalities are the same
 Copyright: (c) 2026 Blind Art. All rights reserved.
 
 SIDETRACK SALLY: THE FIRST GATHERING - CHARACTERS AND BACKGROUNDS
 
-Visual style: Bright whimsical fantasy anime style with warm, glowing colors
+Visual style: Bright whimsical anime style with warm, glowing colors, set in a modern-day small town
 
 DESIGN RULES
 Keep every character looking the same in every scene.
@@ -16,62 +17,53 @@ Characters' hands are empty in their pictures. Props such as the sketchbook, gad
 CHARACTERS
 
 1. Sidetrack Sally (Sally)
-File name: Sidetrack_Sally.png
-Young woman, about 24, a cheerful wizard-in-training
+Young woman, about 24, cheerful and curious, in modern everyday clothes
 Long blonde hair, bright blue eyes, a big curious smile
-Mismatched enchanted wizard robes in soft pink with patches of other colors, a leather satchel at her side
-An ornate wooden staff with a glowing crystal, clipped to her belt
+A soft pink hoodie with a few colorful patches sewn on, a bright rainbow scarf, light blue jeans, pink sneakers, a brown canvas crossbody bag
 Curious, kind-hearted and very easily distracted
 
 2. Skater Skip (Skip)
-File name: Skater_Skip.png
-Young man, about 22, tan and athletic, masculine build
+Young man, about 22, tan and athletic, masculine build, in modern skater clothes
 Long blonde hair, worn loose or tied up in a man bun, bright blue eyes, a big friendly grin
-Sleek racing jacket with a hood over a racing vest, skater-style clothes with fantasy trim
-Rune-powered skateboard with glowing blue runes on the deck and wheels
+A blue zip-up track jacket with white stripes over a graphic t-shirt, baggy khaki cargo shorts, high-top sneakers, a backwards cap clipped to his belt loop
+A modern skateboard with a blue deck and orange wheels
 Fearless, funny and always polite
 
 3. Dark Dan (Dan)
-File name: Dark_Dan_Bright.png
-A brooding, magnetic bard, about 30, lean and tall
+A brooding, magnetic musician, about 30, lean and tall, in modern clothes
 Long dark brown hair, shaved on the sides, long in front falling over one eye, sharp icy blue eyes, short stubble
 Small gauged earrings, a nose ring and a lip ring
-Dark leather armor over a black shirt, with faintly glowing blue runes, a leather satchel at his hip, dark boots
+A black leather jacket over a dark gray band t-shirt, black skinny jeans, black boots, a guitar strap across his chest
 Sarcastic but loyal, says more with music than with words
 
 4. Darling Danielle (Danielle)
-File name: Darling_Danielle_2.png
-A graceful, charming lady knight, about 28, slim and athletic
+A graceful, charming young woman, about 28, slim and athletic, in modern clothes
 Long, curly light brown hair, bright green eyes behind round glasses, a warm confident smile
-Polished silver knight's armor with fine engravings over a flowing lavender gown, a lavender cape
+A lavender denim jacket over a white top, a flowing lavender skirt, white sneakers, a small silver gadget bag on her shoulder
 Witty, playful, fiercely protective and kind
 
 5. Creative Callie (Callie)
-File name: Creative_Callie.png
-A kind young woman artist, about 30, slim
+A kind young woman artist, about 30, slim, in modern clothes
 Very long, wavy light brown hair, round gold wire glasses, warm brown eyes, a gentle smile, a small pendant necklace
-A long robe of deep blue and rust red with gold swirling patterns, wide sleeves, a brown leather belt, a few colorful paint smudges on her fingers
+A loose rust red cardigan over a deep blue t-shirt, paint-splattered jeans, brown ankle boots, a few colorful paint smudges on her fingers
 Imaginative, passionate, a little scatterbrained, and kind
 
 6. Zen Zena (Zena)
-File name: Zen_Zena.png
-A calm, wise woman, about 32, graceful and slender
+A calm, wise woman, about 32, graceful and slender, in modern clothes
 Long, flowing silver-white hair, a peaceful face, her eyes gently closed (she is blind but senses everything)
-Layered blue and silver robes with a soft blue hood draped at her shoulders, a brown leather belt
+A soft flowing blue tunic top, wide silver-gray linen pants, simple sandals, a light blue shawl around her shoulders
 Wise, gentle and grounded, with a dry sense of humor
 
 7. Grumpy Gus (Gus)
-File name: Grumpy_Gus.png
-A big, rugged warrior, about 48, broad shoulders, sturdy build
+A big, rugged man, about 48, broad shoulders, sturdy build, in modern work clothes
 Light brown cropped hair, a long gray goatee, blue-gray eyes, a weathered face with a permanent scowl
-Dented, battered steel armor with a steel chest plate over a dark red tunic, heavy boots
+A dark red flannel shirt with rolled sleeves over a gray t-shirt, worn work jeans, heavy brown work boots
 Gruff but loyal, short-tempered, secretly caring
 
 8. Ambush Annie (Annie)
-File name: Ambush_Annie.png
-A young woman, about 23, curvy and strong
+A young woman, about 23, curvy and strong, in modern clothes
 Short curly red hair, a round freckled face, sharp blue eyes, a sly confident smile, round teal earrings and a teal pendant necklace
-A fitted dark brown leather rogue vest over a mustard yellow shirt, a short dark green hooded cloak, dark trousers, a wide belt with little pouches and gadgets, a small brown satchel, sturdy boots
+A dark green hooded jacket over a mustard yellow t-shirt, dark cargo pants with lots of pockets, sturdy brown boots, a small brown backpack
 Cunning, witty, fearless, and secretly kind
 
 ==========
