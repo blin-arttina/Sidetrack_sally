@@ -1,15 +1,16 @@
 Owner: Blind Art
 Created: 2026-12-30T07:00:00-06:00 (America/Chicago)
-Updated: 2026-12-30T08:20:00-06:00 - the eight heroes now wear modern-day clothes; faces, hair and personalities are the same
+Updated: 2026-12-30T08:45:00-06:00 - realistic, lifelike style for everything; the eight heroes wear modern-day clothes, with the same faces, hair and personalities as their pictures from the earlier stories
 Copyright: (c) 2026 Blind Art. All rights reserved.
 
 SIDETRACK SALLY: THE FIRST GATHERING - CHARACTERS AND BACKGROUNDS
 
-Visual style: Bright whimsical anime style with warm, glowing colors, set in a modern-day small town
+Visual style: Realistic and lifelike, like a live-action family movie: real-looking people, places and textures, natural warm light, gentle colors, set in a modern-day small town
 
 DESIGN RULES
 Keep every character looking the same in every scene.
 Pictures are for all ages. Cozy, funny and adventurous, never scary.
+Each hero keeps the same face as their picture in the earlier Sidetrack Sally stories.
 Characters' hands are empty in their pictures. Props such as the sketchbook, gadget, teacup, notebook, phone, flashlight and metal box are drawn separately.
 
 ==========
