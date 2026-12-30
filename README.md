@@ -67,3 +67,9 @@ On 2026-12-25, Zen Zena and the Whispering Grove was made ready for Book Animato
 - Book Animator script: production/Sidetrack_Sally_and_the_Mysterious_Trapdoor_Book_Animator_Script.txt
 - Design list: production/Sidetrack_Sally_and_the_Mysterious_Trapdoor_Design_List.txt (Sally written exactly as in Potion of Focus, so her puppet comes in by itself; new: Guardian, Granny Mae (Sally's grandmother), Betrayer)
 - Needs Book Animator 2.25 or newer (Grandmother's echo fades in, the cat disappears behind the tapestry).
+
+## Sidetrack Sally and the Call of the Ancients (added 2026-12-30)
+A short, mysterious story told only by voices: the Ancients of the Order of the Echoes (The Elder, The Keeper and The Echo) wake beneath the stone and show the eight heroes, one by one, on the Eye of Echoes, a glowing magic screen. A Great Hush is coming, and the heroes must be brought together. It leads into The First Gathering.
+- production/Sidetrack_Sally_and_the_Call_of_the_Ancients_Book_Animator_Script.txt
+- production/Sidetrack_Sally_and_the_Call_of_the_Ancients_Design_List.txt
+Needs Book Animator 2.34 or newer (voice-only characters and the Show: screen).

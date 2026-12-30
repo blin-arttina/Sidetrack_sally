@@ -1,0 +1,65 @@
+Owner: Blind Art
+Created: 2026-12-30T05:15:00-06:00 (America/Chicago)
+Copyright: (c) 2026 Blind Art. All rights reserved.
+
+Scene 1: The Voices Awaken
+Room: Hall of Echoes
+Music: mysterious ancient
+Background sound: low wind
+Weather: shadow
+Show: off
+The Echo (whispering): Listen... Can you hear us?
+The Elder (slow, deep): For a thousand years we have slept beneath the stone. Now the stones are trembling.
+The Keeper (calm, soft): Something stirs at the edge of the world. A silence is coming. Not the gentle quiet of night, but a Great Hush that swallows laughter, music and wonder.
+The Echo (whispering): Sidetrack Sally and the Call of the Ancients. A Sidetrack Sally and Friends adventure.
+The Elder (slow, deep): We are the Ancients, the first voices of the Order of the Echoes. We cannot walk the world anymore. We can only call.
+The Keeper (calm, soft): Then let us call the ones who can answer. Open the Eye of Echoes.
+SFX: magic chime
+Weather: off
+The Echo (whispering, amazed): The Eye is opening...
+
+Scene 2: The Eye of Echoes
+Room: Hall of Echoes
+Music: mysterious ancient
+Background sound: low wind
+Show: Sidetrack Sally
+The Keeper (warm): The first is a girl who never stays on task. Her mind wanders down every path, and so she finds the doors no one else can see.
+The Echo (whispering): Sidetrack Sally. She has already walked our tunnels. She already wears our pendant.
+Show: Skater Skip
+The Elder (slow, deep): The second rides faster than fear. Where the road breaks, he jumps.
+The Echo (whispering): Skater Skip.
+Show: Grumpy Gus
+The Keeper (amused): The third complains about everything... and protects everyone. His walls have never fallen.
+The Echo (whispering): Grumpy Gus.
+Show: Darling Danielle
+The Elder (slow, deep): The fourth carries a sword and a promise. She fights with honor, even when no one is watching.
+The Echo (whispering): Darling Danielle.
+Show: Dark Dan
+The Keeper (soft): The fifth sings songs made of shadow. He knows that the dark is not always the enemy.
+The Echo (whispering): Dark Dan.
+Show: Zen Zena
+The Elder (slow, deep): The sixth hears the forest breathe. When the world shakes, she is still.
+The Echo (whispering): Zen Zena.
+Show: Creative Callie
+The Keeper (warm): The seventh paints doors into worlds that were never there before. Her imagination is a kind of magic.
+The Echo (whispering): Creative Callie.
+Show: Ambush Annie
+The Elder (slow, deep, almost smiling): The eighth can take anything from anyone. Even a secret from the shadows.
+The Echo (whispering): Ambush Annie.
+SFX: magic chime
+
+Scene 3: The Gathering Call
+Room: Hall of Echoes
+Music: mysterious ancient
+Background sound: low wind
+Show: everyone
+The Keeper (serious): Eight hearts. Eight gifts. Alone, each one is a single note.
+The Elder (slow, deep): But together, they are a song. And only a song can break the Great Hush.
+The Echo (worried, whispering): They do not know each other well yet. Some of them have never even met.
+The Keeper (calm): Then they must be brought together. Before the stars go quiet. Before the last echo fades.
+The Elder (slow, deep): Send the call. Into dreams, into whispers, into the wind itself.
+SFX: deep bell
+The Echo (whispering): Sally... Skip... Gus... Danielle... Dan... Zena... Callie... Annie...
+The Keeper (soft): Find each other. The world will need every one of you.
+Show: off
+The Echo (whispering, fading): The Gathering... begins...
