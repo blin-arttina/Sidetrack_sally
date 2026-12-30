@@ -73,3 +73,9 @@ A short, mysterious story told only by voices: the Ancients of the Order of the 
 - production/Sidetrack_Sally_and_the_Call_of_the_Ancients_Book_Animator_Script.txt
 - production/Sidetrack_Sally_and_the_Call_of_the_Ancients_Design_List.txt
 Needs Book Animator 2.34 or newer (voice-only characters and the Show: screen).
+
+## Sidetrack Sally: The First Gathering (Book Animator, added 2026-12-30)
+The whole gang's first adventure, in 10 scenes: the gang forms at the skate ramp, Sally and Skip follow the star stones through the woods, Annie helps them across the creek, and all eight solve the lock at the Gathering Tree. It follows The Call of the Ancients.
+- production/Sidetrack_Sally_The_First_Gathering_Book_Animator_Script.txt
+- production/Sidetrack_Sally_The_First_Gathering_Design_List.txt
+Made from Sidetrack_Sally_The_First_Gathering_Complete.txt; the story's words are kept, with two "picture" words changed to "snapshot" so no picture prop appears. Needs Book Animator 2.38 or newer.
