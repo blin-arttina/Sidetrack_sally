@@ -79,3 +79,11 @@ The whole gang's first adventure, in 10 scenes: the gang forms at the skate ramp
 - production/Sidetrack_Sally_The_First_Gathering_Book_Animator_Script.txt
 - production/Sidetrack_Sally_The_First_Gathering_Design_List.txt
 Made from Sidetrack_Sally_The_First_Gathering_Complete.txt; the story's words are kept, with two "picture" words changed to "snapshot" so no picture prop appears. Needs Book Animator 2.38 or newer.
+
+## Sidetrack Sally: The Egyptian Enigma (Book Animator, added 2026-12-31)
+The gang travels to Egypt with their guide, Professor Omar Karim, in 9 scenes: the Great Pyramid's strange carvings, the hidden space beneath the Sphinx, the glowing star map at the Cairo Museum, the Temple of Hathor, and a secret underground chamber. Realistic style, with the heroes in traditional Egyptian clothing.
+- production/Sidetrack_Sally_The_Egyptian_Enigma_Book_Animator_Script.txt
+- production/Sidetrack_Sally_The_Egyptian_Enigma_Design_List.txt
+- production/Sidetrack_Sally_The_Egyptian_Enigma_YouTube_description.txt
+- production/Sidetrack_Sally_The_Egyptian_Enigma_thumbnail.jpg
+Made from books/From_Dropbox/Text_TXT/Sidetrack_Sally_Egyptian_Enigma.txt; the story's words are kept, with one typo fixed ("ancientest" became "ancient temples").
