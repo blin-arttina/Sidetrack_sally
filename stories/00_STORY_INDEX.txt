@@ -2,6 +2,7 @@ SIDETRACK SALLY STORY INDEX
 
 Owner: Blind Art
 Created: 2026-12-31 12:11:28 CST
+Updated: 2026-12-31 12:35:23 CST
 © 2026 Blind Art. All rights reserved.
 
 HOW THE FOLDERS WORK
@@ -102,8 +103,8 @@ LONGER STORIES AND BOOKS
 
 14. The Black Cat and the Trapdoor in the Woods
 Folder: stories/The_Black_Cat_and_the_Trapdoor_in_the_Woods
-Status: ENDING MISSING
-Chapters 1 to 6. No Chapter 7 or ending has been found.
+Status: IN PROGRESS
+Chapters 1 to 6 are the original story. Chapter 7 is a new draft, written 2026-12-31, waiting for Blind Art to review. The ending is still to be written.
 Words: about 4,150
 
 15. The Signal From Space
