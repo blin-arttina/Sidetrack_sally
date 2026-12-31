@@ -1,0 +1,186 @@
+SIDETRACK SALLY STORY INDEX
+
+Owner: Blind Art
+Created: 2026-12-31 12:11:28 CST
+© 2026 Blind Art. All rights reserved.
+
+HOW THE FOLDERS WORK
+
+Each story has its own folder inside the stories folder.
+Chapter files are numbered, so they stay in reading order.
+other_versions holds older copies and different versions of the same story.
+pictures holds the story's pictures, named by chapter.
+Cartoon scripts, design lists, captions and thumbnails are in the production folder, because the YouTube uploader looks for them there.
+
+==================================================
+SHORT STORIES
+==================================================
+
+1. The First Gathering
+Folder: stories/The_First_Gathering
+Status: COMPLETE
+The opening and chapters 1 to 6. Chapter 5 was written new in December 2026 because the original was missing. Three other versions of the story are kept in other_versions.
+Words: about 1,500
+Cartoon files: production, names starting with Sidetrack_Sally_The_First_Gathering
+
+2. Potion of Focus
+Folder: stories/Potion_of_Focus
+Status: COMPLETE
+Words: about 450
+Cartoon files: production, names starting with Sidetrack_Sally_and_the_Potion_of_Focus and Potion_of_Focus
+
+3. Skater Skip Race Through the Rift
+Folder: stories/Skater_Skip_Race_Through_the_Rift
+Status: COMPLETE
+Words: about 600
+Cartoon files: production, names starting with Skater_Skip
+
+4. Grumpy Gus Siege of Ironhold
+Folder: stories/Grumpy_Gus_Siege_of_Ironhold
+Status: COMPLETE
+Words: about 650
+Cartoon files: production, names starting with Grumpy_Gus
+
+5. Darling Danielle Duel of Honor
+Folder: stories/Darling_Danielle_Duel_of_Honor
+Status: COMPLETE
+Words: about 550
+Cartoon files: production, names starting with Darling_Danielle
+
+6. Dark Dan Song of Shadows
+Folder: stories/Dark_Dan_Song_of_Shadows
+Status: COMPLETE
+Words: about 550
+Cartoon files: production, names starting with Dark_Dan
+
+7. Zen Zena Whispering Grove
+Folder: stories/Zen_Zena_Whispering_Grove
+Status: COMPLETE
+Words: about 550
+Cartoon files: production, names starting with Zen_Zena
+
+8. Creative Callie Painted Portal
+Folder: stories/Creative_Callie_Painted_Portal
+Status: COMPLETE
+Words: about 550
+Cartoon files: production, names starting with Creative_Callie
+
+9. Ambush Annie Heist of the Emerald Crown
+Folder: stories/Ambush_Annie_Heist_of_the_Emerald_Crown
+Status: COMPLETE
+Words: about 600
+Cartoon files: production, names starting with Ambush_Annie
+
+10. Ambush Annie Sapphire Vault
+Folder: stories/Ambush_Annie_Sapphire_Vault
+Status: COMPLETE
+Not made into a cartoon yet.
+Words: about 550
+
+11. The Enchanted Ball
+Folder: stories/The_Enchanted_Ball
+Status: COMPLETE
+Words: about 850
+Cartoon files: production, names starting with The_Enchanted_Ball
+
+12. The Mysterious Trapdoor
+Folder: stories/The_Mysterious_Trapdoor
+Status: COMPLETE
+All 13 chapters are in one file.
+Words: about 1,150
+Cartoon files: production, names starting with Sidetrack_Sally_and_the_Mysterious_Trapdoor
+
+13. The Egyptian Enigma
+Folder: stories/The_Egyptian_Enigma
+Status: COMPLETE
+Words: about 900
+Cartoon files: production, names starting with Sidetrack_Sally_The_Egyptian_Enigma
+
+==================================================
+LONGER STORIES AND BOOKS
+==================================================
+
+14. The Black Cat and the Trapdoor in the Woods
+Folder: stories/The_Black_Cat_and_the_Trapdoor_in_the_Woods
+Status: ENDING MISSING
+Chapters 1 to 6. No Chapter 7 or ending has been found.
+Words: about 4,150
+
+15. The Signal From Space
+Folder: stories/The_Signal_From_Space
+Status: COMPLETE
+Chapters 1 to 5.
+Words: about 1,900
+
+16. Meet Sally
+Folder: stories/Meet_Sally
+Status: NOTES ONLY
+Chapters 1 to 9 and a final scene exist as short notes, with the pictures matched to each chapter. One scene is written out: Scene_Skip_Brings_Sally_Home_unfinished.txt.
+Words: about 950
+
+17. Pyramid Investigation
+Folder: stories/Pyramid_Investigation
+Status: COMPLETE
+Chapters 1 to 12. Chapters 4, 7, 8, 9, 10 and 12 and the first part of Chapter 3 were missing from the Dropbox copy and were found in the saved ChatGPT chats.
+Words: about 14,000
+
+18. Moon Investigation
+Folder: stories/Moon_Investigation
+Status: COMPLETE
+Chapters 1 to 50 and the epilogue (numbered 51). The full Chapter 2 and the first part of Chapter 34 were found in the saved ChatGPT chats. There are two chapters numbered 34, so they are Part 1 and Part 2.
+Words: about 27,650
+
+19. Origins of Belief
+Folder: stories/Origins_of_Belief
+Status: COMPLETE
+Chapters 1 to 10, with pictures for chapters 4 to 10.
+Words: about 3,750
+
+20. Secrets Beyond
+Folder: stories/Secrets_Beyond
+Status: COMPLETE
+Chapters 1 to 4.
+Words: about 2,200
+
+21. Book 1 Planets
+Folder: stories/Book_1_Planets
+Status: COMPLETE
+Chapters 1 to 8, Earth to Planet Nine.
+Words: about 4,100
+
+22. Solar Adventures
+Folder: stories/Solar_Adventures
+Status: COMPLETE
+Title page, chapters 1 to 12 and the final chapter.
+Words: about 2,050
+
+23. Solar System Short Book
+Folder: stories/Solar_System_Short_Book
+Status: COMPLETE
+Ten very short chapters in one file.
+Words: about 250
+
+24. The Forgotten Dimension
+Folder: stories/The_Forgotten_Dimension
+Status: COMPLETE
+Chapters 1 to 34 and the epilogue (numbered 35). The book had two chapters numbered 30 that follow each other, so they are Part 1 and Part 2. A different version of the story is in other_version_The_Veil: it has no Chapter 20 and stops partway through Chapter 26.
+Words: about 34,750
+
+25. Sidetrack Sally and the Call of the Ancients
+Folder: production (this story was written as a cartoon script)
+Status: COMPLETE
+
+==================================================
+STILL MISSING
+==================================================
+
+Only the titles of these three have been found (see stories/_Missing_Stories):
+Sidetrack Sally and the Lost Map
+Dark Dan and the Storm Cave
+Skater Skip Battle in the Park
+
+==================================================
+COLLECTIONS
+==================================================
+
+stories/_Collections holds the nine-story PDF, the character picture book, the intro video script and three audio recordings.

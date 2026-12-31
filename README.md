@@ -1,6 +1,6 @@
 <!--
   Owner:   Blind Art
-  Updated: 2026-12-17 07:15:00 CST (America/Chicago)
+  Updated: 2026-12-31 12:11:28 CST (America/Chicago)
 -->
 
 # Sidetrack Sally
@@ -12,18 +12,19 @@ Sidetrack Sally stories, books, characters and story art.
 
 ## Folder map
 
+Start with **`stories/00_STORY_INDEX.txt`**. It lists every story, its parts, and what is still missing.
+
 | Where | What is inside |
 |---|---|
-| Top folder | Short stories (Lost Map characters: Grumpy Gus, Skater Skip, Dark Dan, Ambush Annie, Darling Danielle, Creative Callie, Zen Zena), Book 1, Complete Book, Master Character Sheet, ancient-places illustrations |
-| `writing/Book_1_Planets` | Book 1 chapters: Earth, Sun, Moon, Mars, Ceres, Jupiter, Saturn, Uranus/Neptune/Planet Nine, narrator script, large-text Chapter 1 |
-| `writing/Origins_of_Belief` | Origins of Belief, Chapters 1-10 |
-| `writing/Secrets_Beyond` | Secrets Beyond, Chapters 1-4 |
-| `writing/Other` | Recommended reading list |
-| `characters` | Character profiles list, and `Sidetrack_Sally_Character_Sheet.html`: a black-background character sheet with every character's picture and profile |
-| `images/characters` | Character pictures: Sally, Zen Zena, Skater Skip, Ambush Annie, Creative Callie, Dark Dan, Darling Danielle, Grumpy Gus |
-| `production` | Potion of Focus storyboards and script, Zen Zena Whispering Grove voice script, Skater Skip Book Animator script and design list, character voices and looks, press kit, Skater Skip cue sheet and voice layout |
-| `images/story_art` | Story pictures of Sally, Zen Xena and friends |
-| `archives` | Sidetrack Sally Full Collection ZIP |
+| `stories` | One folder for each story, with numbered chapters. `other_versions` holds older copies and `pictures` holds chapter pictures |
+| `stories/_Collections` | Nine-story PDF, character picture book, intro video script, audio recordings |
+| `stories/_Missing_Stories` | Stories where only the title has been found |
+| `characters` | Character profiles, master character sheet and the black-background character sheet page |
+| `images/characters` | Character pictures |
+| `images/story_art` | Story pictures not matched to a story yet |
+| `production` | Cartoon scripts, design lists, captions, thumbnails and YouTube descriptions (the YouTube uploader reads this folder) |
+
+On 2026-12-31 all the stories were sorted into `stories`. Notes below that are older than this may name the old folders (`writing`, `books/From_Dropbox`, `archives` or the top folder).
 
 The `writing`, `characters`, `images/story_art` and `archives` folders were moved here from the Projects repository on 2026-12-14. The `images/characters` and `production` folders came from the My_apps repository the same day. (A stray word "Jason" was removed from Potion_of_Focus_Storyboard_v2.json so it opens correctly.)
 
@@ -57,13 +58,13 @@ On 2026-12-25, Zen Zena and the Whispering Grove was made ready for Book Animato
 - Needs Book Animator 2.20 or newer (smoke, grapple rope, sitting at a table).
 
 ## The Enchanted Ball: A Gathering of Heroes (2026-12-27)
-- Story: The enchanted ball.txt (complete copy from the notepad backup on Google Drive)
+- Story: stories/The_Enchanted_Ball/The enchanted ball.txt (complete copy from the notepad backup on Google Drive)
 - Book Animator script: production/The_Enchanted_Ball_A_Gathering_of_Heroes_Book_Animator_Script.txt
 - Design list: production/The_Enchanted_Ball_A_Gathering_of_Heroes_Design_List.txt (the eight heroes written exactly as in their own stories, plus Queen Karen)
 - Needs Book Animator 2.23 or newer: it brings the heroes' puppets and voices in from the saved stories by itself.
 
 ## Sidetrack Sally and the Mysterious Trapdoor (2026-12-28)
-- Story: The mysterious trapdoor.txt
+- Story: stories/The_Mysterious_Trapdoor/The mysterious trapdoor.txt
 - Book Animator script: production/Sidetrack_Sally_and_the_Mysterious_Trapdoor_Book_Animator_Script.txt
 - Design list: production/Sidetrack_Sally_and_the_Mysterious_Trapdoor_Design_List.txt (Sally written exactly as in Potion of Focus, so her puppet comes in by itself; new: Guardian, Granny Mae (Sally's grandmother), Betrayer)
 - Needs Book Animator 2.25 or newer (Grandmother's echo fades in, the cat disappears behind the tapestry).
@@ -78,7 +79,7 @@ Needs Book Animator 2.34 or newer (voice-only characters and the Show: screen).
 The whole gang's first adventure, in 10 scenes: the gang forms at the skate ramp, Sally and Skip follow the star stones through the woods, Annie helps them across the creek, and all eight solve the lock at the Gathering Tree. It follows The Call of the Ancients.
 - production/Sidetrack_Sally_The_First_Gathering_Book_Animator_Script.txt
 - production/Sidetrack_Sally_The_First_Gathering_Design_List.txt
-Made from Sidetrack_Sally_The_First_Gathering_Complete.txt; the story's words are kept, with two "picture" words changed to "snapshot" so no picture prop appears. Needs Book Animator 2.38 or newer.
+Made from stories/The_First_Gathering/Sidetrack_Sally_The_First_Gathering_Complete.txt; the story's words are kept, with two "picture" words changed to "snapshot" so no picture prop appears. Needs Book Animator 2.38 or newer.
 
 ## Sidetrack Sally: The Egyptian Enigma (Book Animator, added 2026-12-31)
 The gang travels to Egypt with their guide, Professor Omar Karim, in 9 scenes: the Great Pyramid's strange carvings, the hidden space beneath the Sphinx, the glowing star map at the Cairo Museum, the Temple of Hathor, and a secret underground chamber. Realistic style, with the heroes in traditional Egyptian clothing.
@@ -86,8 +87,8 @@ The gang travels to Egypt with their guide, Professor Omar Karim, in 9 scenes: t
 - production/Sidetrack_Sally_The_Egyptian_Enigma_Design_List.txt
 - production/Sidetrack_Sally_The_Egyptian_Enigma_YouTube_description.txt
 - production/Sidetrack_Sally_The_Egyptian_Enigma_thumbnail.jpg
-Made from books/From_Dropbox/Text_TXT/Sidetrack_Sally_Egyptian_Enigma.txt; the story's words are kept, with one typo fixed ("ancientest" became "ancient temples").
+Made from stories/The_Egyptian_Enigma/other_versions/one_word_per_line_dropbox_copy.txt; the story's words are kept, with one typo fixed ("ancientest" became "ancient temples").
 
 ## Stories saved from the notepad backup (added 2026-12-31)
-- Ambush_Annie_Sapphire_Vault.txt: Ambush Annie and the Sapphire Vault, a complete 4-chapter voice script. A different story from The Heist of the Emerald Crown.
-- writing/Other/Skip_Brings_Sally_Home_unfinished.txt: a short, unfinished scene where Skip brings Sally home and she meets Zena (notepad title: Meet Sally).
+- stories/Ambush_Annie_Sapphire_Vault/Ambush_Annie_Sapphire_Vault.txt: Ambush Annie and the Sapphire Vault, a complete 4-chapter voice script. A different story from The Heist of the Emerald Crown.
+- stories/Meet_Sally/Scene_Skip_Brings_Sally_Home_unfinished.txt: a short, unfinished scene where Skip brings Sally home and she meets Zena (notepad title: Meet Sally).
