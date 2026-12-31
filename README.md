@@ -87,3 +87,7 @@ The gang travels to Egypt with their guide, Professor Omar Karim, in 9 scenes: t
 - production/Sidetrack_Sally_The_Egyptian_Enigma_YouTube_description.txt
 - production/Sidetrack_Sally_The_Egyptian_Enigma_thumbnail.jpg
 Made from books/From_Dropbox/Text_TXT/Sidetrack_Sally_Egyptian_Enigma.txt; the story's words are kept, with one typo fixed ("ancientest" became "ancient temples").
+
+## Stories saved from the notepad backup (added 2026-12-31)
+- Ambush_Annie_Sapphire_Vault.txt: Ambush Annie and the Sapphire Vault, a complete 4-chapter voice script. A different story from The Heist of the Emerald Crown.
+- writing/Other/Skip_Brings_Sally_Home_unfinished.txt: a short, unfinished scene where Skip brings Sally home and she meets Zena (notepad title: Meet Sally).
